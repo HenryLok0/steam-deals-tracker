@@ -4,6 +4,20 @@
 <title>Steam Deals Tracker</title>
 <link>https://steam-deals.henrylok.me/</link>
 <description>Temporarily free and newly added Steam deals.</description>
-<lastBuildDate>Sun, 29 Nov 2026 21:58:52 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:04:31 +0000</lastBuildDate>
+<item>
+<title>Orion Blue</title>
+<link>https://store.steampowered.com/app/4264000/</link>
+<guid isPermaLink="false">4264000</guid>
+<pubDate>Mon, 30 Nov 2026 07:04:31 +0000</pubDate>
+<description>Orion Blue is a cozy fishing life game set on a beautiful ocean planet. Catch fish, turn your catch into furniture and tools, and make friends with the locals. Fish by hand, or relax and let the game progress with Idle Mode. Build a life of your own on this peaceful planet.</description>
+</item>
+<item>
+<title>Sakura Arms ~Radiant Duels~</title>
+<link>https://store.steampowered.com/app/3446770/</link>
+<guid isPermaLink="false">3446770</guid>
+<pubDate>Mon, 30 Nov 2026 07:04:31 +0000</pubDate>
+<description>Sakura Arms is a unique on-the-spot deck-building card game. Choose two Megami, combine their martial arts, anticipate your opponent’s tactics, and build a 10-card deck after seeing both sides’ selections.</description>
+</item>
 </channel>
 </rss>
