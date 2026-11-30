@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:04:31+00:00",
+  "updated_at": "2026-11-30T12:45:21+00:00",
   "total_count": 5331,
   "active_count": 346,
   "games": [
@@ -22684,6 +22684,31 @@
           "currency": "USD",
           "original": 1799,
           "final": 1529
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 9500,
+          "final": 8075
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 31800,
+          "final": 27000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 6300,
+          "final": 5355
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 255000,
+          "final": 216700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1990000,
+          "final": 1691000
         }
       },
       "review_hint": "Mixed<br>69% of the 23 user reviews for this game are positive.",
@@ -22698,7 +22723,7 @@
       "search_text": "orion blue orion blue orion blue is a cozy fishing life game set on a beautiful ocean planet. catch fish, turn your catch into furniture and tools, and make friends with the locals. fish by hand, or relax and let the game progress with idle mode. build a life of your own on this peaceful planet. adventure casual indie rpg simulation sports single-player full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil russian schinese spanish-latin tchinese thai ukrainian turkish mixed<br>69% of the 23 user reviews for this game are positive.",
       "first_seen": "2026-11-30T07:04:31+00:00",
       "last_seen": "2026-11-30T07:04:31+00:00",
-      "updated_at": "2026-11-30T07:04:31+00:00"
+      "updated_at": "2026-11-30T12:45:21+00:00"
     },
     {
       "app_id": 753640,
@@ -26818,6 +26843,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 10500,
+          "final": 9450
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 34800,
+          "final": 31300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7000,
+          "final": 6300
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 300000,
+          "final": 270000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2250000,
+          "final": 2025000
         }
       },
       "review_hint": "Positive<br>88% of the 25 user reviews for this game are positive.",
@@ -26832,7 +26882,7 @@
       "search_text": "sakura arms ~radiant duels~ sakura arms ~radiant duels~ sakura arms is a unique on-the-spot deck-building card game. choose two megami, combine their martial arts, anticipate your opponent’s tactics, and build a 10-card deck after seeing both sides’ selections. strategy early access single-player multi-player pvp online pvp steam achievements custom volume controls playable without timed input steam cloud stats steam leaderboards family sharing english schinese tchinese japanese korean positive<br>88% of the 25 user reviews for this game are positive.",
       "first_seen": "2026-11-30T07:04:31+00:00",
       "last_seen": "2026-11-30T07:04:31+00:00",
-      "updated_at": "2026-11-30T07:04:31+00:00"
+      "updated_at": "2026-11-30T12:45:21+00:00"
     },
     {
       "app_id": 2764460,
