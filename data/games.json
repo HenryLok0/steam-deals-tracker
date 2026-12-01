@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:27:38+00:00",
+  "updated_at": "2026-12-01T05:18:27+00:00",
   "total_count": 5335,
   "active_count": 344,
   "games": [
@@ -12524,6 +12524,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 2699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 23500,
+          "final": 21150
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 99900,
+          "final": 89900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 16000,
+          "final": 14400
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 385000,
+          "final": 346500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3900000,
+          "final": 3510000
         }
       },
       "review_hint": "Mostly Positive<br>74% of the 39 user reviews for this game are positive.",
@@ -12538,7 +12563,7 @@
       "search_text": "freestyle football 2 freestyle football 2 freestyle football 2 is a fast-paced, 5v5 match-based online multiplayer soccer game. each position has a unique role, and you'll utilize a variety of strategies and skills to achieve victory with your team. stylish play and unique characters transform the pitch into a stage. action massively multiplayer sports single-player multi-player pvp online pvp co-op online co-op cross-platform multiplayer full controller support gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support family sharing english korean french german spanish-spain japanese portuguese-brazil schinese tchinese mostly positive<br>74% of the 39 user reviews for this game are positive.",
       "first_seen": "2026-12-01T01:27:38+00:00",
       "last_seen": "2026-12-01T01:27:38+00:00",
-      "updated_at": "2026-12-01T01:27:38+00:00"
+      "updated_at": "2026-12-01T05:18:27+00:00"
     },
     {
       "app_id": 285900,
@@ -13888,6 +13913,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 974
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8700,
+          "final": 5655
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 30800,
+          "final": 20000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5900,
+          "final": 3835
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 190000,
+          "final": 123500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1600000,
+          "final": 1040000
         }
       },
       "review_hint": "Mostly Positive<br>75% of the 86 user reviews for this game are positive.",
@@ -13902,7 +13952,7 @@
       "search_text": "grimkeep grimkeep grimkeep is a roguelite dice-builder in a nightmare fairytale. find items, roll your dice, and optimize your build to fire off massive damage. cut through the horrors in the cursed city to get to the princess. then end her. adventure indie rpg single-player steam achievements full controller support custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input dualsense controller support dualsense controller support save anytime touch only option steam cloud family sharing english french italian german spanish-spain portuguese-brazil portuguese---portugal russian schinese swedish ukrainian japanese korean tchinese polish turkish mostly positive<br>75% of the 86 user reviews for this game are positive.",
       "first_seen": "2026-12-01T01:27:38+00:00",
       "last_seen": "2026-12-01T01:27:38+00:00",
-      "updated_at": "2026-12-01T01:27:38+00:00"
+      "updated_at": "2026-12-01T05:18:27+00:00"
     },
     {
       "app_id": 962130,
@@ -22451,6 +22501,31 @@
           "currency": "USD",
           "original": 249,
           "final": 186
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 1700,
+          "final": 1275
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 6900,
+          "final": 5100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1300,
+          "final": 975
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 42000,
+          "final": 31500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 335000,
+          "final": 251000
         }
       },
       "review_hint": "Very Positive<br>94% of the 84 user reviews for this game are positive.",
@@ -22465,7 +22540,7 @@
       "search_text": "paint the town paint the town one morning, every color in town is gone. grab a brush and bring it back: paint houses, cars, trees and towers until the gray city glows again. a calm, satisfying first-person incremental game — from a single brush to a paint cannon. almost half a million square meters are waiting. casual indie simulation single-player steam achievements camera comfort custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english french german spanish-spain japanese korean polish portuguese-brazil russian schinese spanish-latin thai tchinese turkish ukrainian very positive<br>94% of the 84 user reviews for this game are positive.",
       "first_seen": "2026-12-01T01:27:38+00:00",
       "last_seen": "2026-12-01T01:27:38+00:00",
-      "updated_at": "2026-12-01T01:27:38+00:00"
+      "updated_at": "2026-12-01T05:18:27+00:00"
     },
     {
       "app_id": 453090,
@@ -31266,6 +31341,31 @@
           "currency": "USD",
           "original": 2499,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 13500,
+          "final": 10800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 42800,
+          "final": 34200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8700,
+          "final": 6960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 350000,
+          "final": 280000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2800000,
+          "final": 2240000
         }
       },
       "review_hint": "Mixed<br>45% of the 105 user reviews for this game are positive.",
@@ -31280,7 +31380,7 @@
       "search_text": "the brave few the brave few the brave few is a combined arms wwii combat game. experience historically based perspectives during major operations of world war ii, from one of the brave few that fought in combat during world war ii. action adventure casual indie simulation early access single-player multi-player co-op online co-op lan co-op shared/split screen co-op shared/split screen camera comfort custom volume controls adjustable difficulty stereo sound surround sound steam cloud remote play together family sharing english mixed<br>45% of the 105 user reviews for this game are positive.",
       "first_seen": "2026-12-01T01:27:38+00:00",
       "last_seen": "2026-12-01T01:27:38+00:00",
-      "updated_at": "2026-12-01T01:27:38+00:00"
+      "updated_at": "2026-12-01T05:18:27+00:00"
     },
     {
       "app_id": 641990,
