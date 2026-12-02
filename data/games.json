@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:39:34+00:00",
+  "updated_at": "2026-12-02T12:46:02+00:00",
   "total_count": 5348,
   "active_count": 347,
   "games": [
@@ -3265,6 +3265,31 @@
           "currency": "USD",
           "original": 999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6300,
+          "final": 5040
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 21000,
+          "final": 16800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3900,
+          "final": 3120
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 118000,
+          "final": 94400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1120000,
+          "final": 896000
         }
       },
       "review_hint": "Positive<br>87% of the 16 user reviews for this game are positive.",
@@ -3279,7 +3304,7 @@
       "search_text": "book nook book nook build miniature diorama scenes, piece by piece. complete beautiful book nooks as you place furniture, decorations, and small details. relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time. casual single-player steam achievements full controller support adjustable text size custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support steam cloud family sharing english french german spanish-spain japanese portuguese-brazil russian schinese italian korean positive<br>87% of the 16 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 49520,
@@ -4577,6 +4602,31 @@
           "currency": "USD",
           "original": 699,
           "final": 559
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3800,
+          "final": 3040
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 14800,
+          "final": 11800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 2000
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98500,
+          "final": 78800
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 780000,
+          "final": 624000
         }
       },
       "review_hint": "Mostly Positive<br>73% of the 34 user reviews for this game are positive.",
@@ -4591,7 +4641,7 @@
       "search_text": "clear the snow clear the snow play with up to 4 friends and help clear the city of snow. work together using shovels, snow blowers, and heavy machinery to complete jobs and upgrade your gear. enjoy cozy winter vibes, and the freedom to play your own way! casual indie simulation single-player multi-player co-op online co-op steam achievements camera comfort adjustable difficulty #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud family sharing english russian french german spanish-spain schinese portuguese---portugal japanese italian arabic bulgarian czech danish dutch finnish greek hungarian indonesian korean malay norwegian polish portuguese-brazil romanian spanish-latin swedish thai turkish ukrainian vietnamese hindi mostly positive<br>73% of the 34 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 1551980,
@@ -5510,6 +5560,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 2549
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 16000,
+          "final": 13600
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 51800,
+          "final": 44000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 10800,
+          "final": 9180
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 420000,
+          "final": 357000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3350000,
+          "final": 2847000
         }
       },
       "review_hint": "Positive<br>90% of the 11 user reviews for this game are positive.",
@@ -5524,7 +5599,7 @@
       "search_text": "cranked cranked explore, race, and freeride in cranked and experience the raw thrill of downhill mountain biking. it’s fast, responsive, and grounded -- we're chasing what it really feels like to ride. easy to pick up, impossible to put down, and packed with virtually endless skill depth. action indie racing simulation sports early access single-player multi-player pvp online pvp steam achievements camera comfort custom volume controls gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound partial controller support steam cloud includes level editor family sharing english french italian german spanish-spain czech spanish-latin polish positive<br>90% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 1040200,
@@ -5879,6 +5954,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 15600,
+          "final": 12480
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 66000,
+          "final": 52800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 14400,
+          "final": 11520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 327800,
+          "final": 262200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2960000,
+          "final": 2368000
         }
       },
       "review_hint": "Mostly Positive<br>74% of the 39 user reviews for this game are positive.",
@@ -5893,7 +5993,7 @@
       "search_text": "crymelight crymelight crymelight is a roguelike action game set in the world of the afterlife, where girls confront their sins as they fight to gain their freedom. action indie single-player steam achievements full controller support camera comfort custom volume controls adjustable difficulty gamepad recommended keyboard only option #category_playable_at_your_own_pace playable without timed input dualshock controller support dualsense controller support stereo sound steam cloud family sharing english schinese tchinese japanese korean mostly positive<br>74% of the 39 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 1091500,
@@ -9624,6 +9724,31 @@
           "currency": "USD",
           "original": 999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6900,
+          "final": 5520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 26900,
+          "final": 21500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3360
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 96000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 880000
         }
       },
       "review_hint": "Very Positive<br>83% of the 117 user reviews for this game are positive.",
@@ -9638,7 +9763,7 @@
       "search_text": "dune: awakening - filmic archive dlc dune: awakening - filmic archive dlc bring the imperium to dune: awakening with gear inspired by dune: part one and part two. wear iconic armor and stillsuits, build a sardaukar base with 73 construction pieces, and finish it with exclusive décor, weapons, and emotes. action adventure rpg single-player multi-player co-op online co-op downloadable content steam achievements full controller support adjustable text size camera comfort color alternatives custom volume controls playable without timed input save anytime stereo sound subtitle options surround sound steam cloud family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil russian schinese tchinese turkish ukrainian very positive<br>83% of the 117 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 1289670,
@@ -10132,6 +10257,31 @@
           "currency": "USD",
           "original": 799,
           "final": 719
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 4320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 17500,
+          "final": 15700
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3300,
+          "final": 2970
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 105000,
+          "final": 94500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 870000,
+          "final": 783000
         }
       },
       "review_hint": "Positive<br>90% of the 11 user reviews for this game are positive.",
@@ -10146,7 +10296,7 @@
       "search_text": "edenwound edenwound a brutally difficult dungeon crawler rpg with elements inspired by the survival and roguelike genres. face the horrors of eden and discover what lies at the bottom of the abyss... rpg single-player steam achievements full controller support custom volume controls keyboard only option steam cloud family sharing english italian positive<br>90% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 359320,
@@ -11171,6 +11321,31 @@
           "currency": "USD",
           "original": 1599,
           "final": 1359
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 10200,
+          "final": 8670
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 27800,
+          "final": 23600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 6200,
+          "final": 5270
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 180000,
+          "final": 153000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1750000,
+          "final": 1487000
         }
       },
       "review_hint": "Positive<br>86% of the 15 user reviews for this game are positive.",
@@ -11185,7 +11360,7 @@
       "search_text": "figure drawing garden figure drawing garden grab your sketchbook, relax, explore, and draw in your very own figure drawing garden - an immersive virtual garden designed for you to practice and improve at figure drawing. casual indie simulation animation & modeling design & illustration education utilities single-player steam achievements full controller support camera comfort color alternatives custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input save anytime stereo sound family sharing english french italian german spanish-spain japanese korean portuguese-brazil portuguese---portugal russian schinese spanish-latin tchinese polish thai turkish ukrainian filipino hindi irish positive<br>86% of the 15 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 377840,
@@ -16931,6 +17106,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 13800,
+          "final": 12400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3200,
+          "final": 2880
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 105000,
+          "final": 94500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 850000,
+          "final": 765000
         }
       },
       "review_hint": "Very Positive<br>100% of the 84 user reviews for this game are positive.",
@@ -16945,7 +17145,7 @@
       "search_text": "killdozer simulator killdozer simulator a top-down destruction roguelite. bring down every building on your grudge list and turn the living town against itself: gas stations and propane tanks take out the vigilantes, police and soldiers sent to stop you. between runs, build and customize your killdozer with new armor, guns and mounts. action simulation single-player steam achievements full controller support steam workshop adjustable text size camera comfort color alternatives custom volume controls playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound steam cloud stats steam leaderboards includes level editor family sharing english french italian german spanish-spain arabic bulgarian czech danish dutch finnish greek hungarian indonesian japanese korean norwegian polish portuguese-brazil portuguese---portugal romanian russian schinese spanish-latin swedish thai tchinese turkish ukrainian vietnamese very positive<br>100% of the 84 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 701160,
@@ -17126,6 +17326,31 @@
           "currency": "USD",
           "original": 899,
           "final": 809
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 4320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 16900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3900,
+          "final": 3510
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 108000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1000000,
+          "final": 900000
         }
       },
       "review_hint": "Mixed<br>62% of the 80 user reviews for this game are positive.",
@@ -17140,7 +17365,7 @@
       "search_text": "kingdom two crowns: pharaoh lands kingdom two crowns: pharaoh lands pharaoh lands is a dlc for the side-scrolling micro strategy game, kingdom two crowns. adventure within the valley of kings and discover the domain of powerful gods in an ancient egypt-inspired setting as you uncover the source of the chaos throughout the land. adventure indie simulation strategy single-player multi-player co-op online co-op shared/split screen co-op shared/split screen downloadable content steam achievements full controller support dualshock controller support dualsense controller support steam cloud remote play on phone remote play on tablet remote play together family sharing english french italian german spanish-spain japanese korean portuguese-brazil russian schinese tchinese mixed<br>62% of the 80 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 3739580,
@@ -18954,6 +19179,31 @@
           "currency": "USD",
           "original": 549,
           "final": 494
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4308,
+          "final": 3877
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 17200,
+          "final": 15400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3667,
+          "final": 3300
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 87100,
+          "final": 78300
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 738000,
+          "final": 664000
         }
       },
       "review_hint": "Mixed<br>45% of the 66 user reviews for this game are positive.",
@@ -18968,7 +19218,7 @@
       "search_text": "mayday airways mayday airways run a tiny, falling-apart airline with up to 3 friends. fly the plane, serve coffee and burgers to picky passengers, fix a blown engine out on the wing, dodge storms, duck flocks and head-on traffic, race shopping carts through the market and try your luck at the airport casino. action adventure casual indie simulation single-player multi-player co-op online co-op lan co-op steam achievements adjustable text size adjustable difficulty save anytime stereo sound family sharing english turkish french german spanish-spain schinese portuguese-brazil japanese korean polish russian mixed<br>45% of the 66 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 2432860,
@@ -26035,6 +26285,31 @@
           "currency": "USD",
           "original": 599,
           "final": 539
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2970
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 12800,
+          "final": 11500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 1980
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 84500,
+          "final": 76000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 670000,
+          "final": 603000
         }
       },
       "review_hint": "",
@@ -26049,7 +26324,7 @@
       "search_text": "roll for order: sort every set! roll for order: sort every set! a cozy first-person sorting game set in a cluttered 1980s basement. find thousands of scattered dice, identify their sets and return each one to the correct display. play solo or in co-op, choose a fantasy class and unlock magical powers that make sorting easier. casual indie simulation single-player multi-player co-op online co-op steam achievements full controller support custom volume controls #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime stereo sound steam cloud family sharing english french italian german spanish-spain japanese portuguese---portugal schinese russian korean polish",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 965580,
@@ -26869,6 +27144,31 @@
           "currency": "USD",
           "original": 799,
           "final": 639
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 12600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2240
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 92000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 716000
         }
       },
       "review_hint": "Very Positive<br>97% of the 136 user reviews for this game are positive.",
@@ -26883,7 +27183,7 @@
       "search_text": "scrapscrap scrapscrap you're a robot that was left behind to clean up all of humanity's trash. break down trash piece by piece and recycle them into tools, upgrades and a whole crew of helper bots. stack up all the trash and restore the planet in this physics-driven incremental game. play solo or invite up to 2 friends. simulation multi-player co-op online co-op steam achievements full controller support adjustable text size camera comfort custom volume controls adjustable difficulty playable without timed input save anytime stereo sound surround sound steam cloud family sharing english french spanish-spain portuguese-brazil german japanese korean schinese russian very positive<br>97% of the 136 user reviews for this game are positive.",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 1172620,
@@ -27946,6 +28246,31 @@
           "currency": "USD",
           "original": 1299,
           "final": 1169
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6900,
+          "final": 6210
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 24800,
+          "final": 22300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4500,
+          "final": 4050
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 185000,
+          "final": 166500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1450000,
+          "final": 1305000
         }
       },
       "review_hint": "",
@@ -27960,7 +28285,7 @@
       "search_text": "ski lines: trail map ski lines: trail map ski lines is a minimalist strategy game about designing a ski resort map. draw pistes, build lifts, and connect mountain landmarks as new points of interest appear. spend your limited resources wisely, adapt your network each day, and keep the resort moving for as long as possible. casual indie simulation sports strategy single-player steam achievements full controller support steam workshop color alternatives custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime stereo sound steam cloud stats steam leaderboards includes level editor family sharing english french italian german spanish-spain russian schinese",
       "first_seen": "2026-12-02T01:39:34+00:00",
       "last_seen": "2026-12-02T01:39:34+00:00",
-      "updated_at": "2026-12-02T01:39:34+00:00"
+      "updated_at": "2026-12-02T12:46:02+00:00"
     },
     {
       "app_id": 307690,
