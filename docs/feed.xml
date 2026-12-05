@@ -4,7 +4,42 @@
 <title>Steam Deals Tracker</title>
 <link>https://steam-deals.henrylok.me/</link>
 <description>Temporarily free and newly added Steam deals.</description>
-<lastBuildDate>Fri, 04 Dec 2026 22:15:22 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 06:46:34 +0000</lastBuildDate>
+<item>
+<title>Farmed &amp; Dangerous</title>
+<link>https://store.steampowered.com/app/4533230/</link>
+<guid isPermaLink="false">4533230</guid>
+<pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+<description>Not another farming game. Plant by night, then defend your crops from dawn to dusk in a first-person roguelite shooter, solo or in 3-player online co-op. Blast crop-hungry crows out of the sky with shotguns, turrets, air strikes and the occasional RPG. Miss the truck's order and the run is over.</description>
+</item>
+<item>
+<title>Horse Racing Manager</title>
+<link>https://store.steampowered.com/app/2740170/</link>
+<guid isPermaLink="false">2740170</guid>
+<pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+<description>Manage your own horse racing stables, breed and train future champions. Compete across diverse tracks, balance finances, manage staff, and expand your reach in the world of horse racing. Turn ambition into legacy, one choice at a time.</description>
+</item>
+<item>
+<title>Moonlight Cornelia</title>
+<link>https://store.steampowered.com/app/4459420/</link>
+<guid isPermaLink="false">4459420</guid>
+<pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+<description>Akane Riho’s peaceful student life changes when she awakens as the magical girl Moonlight Cornelia. Switch between school exploration and real-time combo battles, customize skills and crests, bond with companions, and stop the Demon Queen’s revival.</description>
+</item>
+<item>
+<title>The Darkside Detective</title>
+<link>https://store.steampowered.com/app/368390/</link>
+<guid isPermaLink="false">368390</guid>
+<pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+<description>Grab your trench coat, tune your sixth sense and join the Darkside Division as they investigate the outright bizarre, the downright dangerous and the confusing cases of Twin Lakes. Flesh-hungry tentacles, mafian zombies, and the occasional missing sock are no match for The Darkside Detective.</description>
+</item>
+<item>
+<title>Tinkerlands</title>
+<link>https://store.steampowered.com/app/2617700/</link>
+<guid isPermaLink="false">2617700</guid>
+<pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+<description>Explore, craft, and fight your way through uncharted islands — solo or with up to 4 players in co-op! Tinkerlands is an exciting survival adventure where you will build your settlement, craft useful tools to survive, and even use magic!</description>
+</item>
 <item>
 <title>AetherCycle</title>
 <link>https://store.steampowered.com/app/4504970/</link>
@@ -27,13 +62,6 @@
 <description>A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!</description>
 </item>
 <item>
-<title>Football Story</title>
-<link>https://store.steampowered.com/app/757550/</link>
-<guid isPermaLink="false">757550</guid>
-<pubDate>Fri, 04 Dec 2026 20:30:38 +0000</pubDate>
-<description>Football Story is a cozy football RPG and life sim about growing up, friendship, and a dream. Develop your skills, explore the town of Lumen Bay, help its residents, and build your own street football team. Rise from your first neighborhood matches to victory over the pros!</description>
-</item>
-<item>
 <title>Horde of Distraction</title>
 <link>https://store.steampowered.com/app/4167640/</link>
 <guid isPermaLink="false">4167640</guid>
@@ -41,32 +69,11 @@
 <description>An incremental game inspired by classic RPGs. Fight monsters, collect rare gear, progress through a vast skill tree, and defeat powerful bosses!</description>
 </item>
 <item>
-<title>I Expect You To Die</title>
-<link>https://store.steampowered.com/app/587430/</link>
-<guid isPermaLink="false">587430</guid>
-<pubDate>Fri, 04 Dec 2026 20:30:38 +0000</pubDate>
-<description>Test your problem-solving skills in this virtual reality escape-the-room puzzle game. Play as a secret agent armed with telekinetic abilities on a mission to stop Zoraxis, an evil corporation with plans for world domination.</description>
-</item>
-<item>
 <title>Lost Bitcoin</title>
 <link>https://store.steampowered.com/app/5427110/</link>
 <guid isPermaLink="false">5427110</guid>
 <pubDate>Fri, 04 Dec 2026 20:30:38 +0000</pubDate>
 <description>Lost Bitcoin is a digging and automation game set in a gigantic junkyard. Collect scrap, burn it for coins, buy upgrades and build a factory that works for you. Crack crates and safes, and check every USB stick to find your lost Bitcoin wallet.</description>
-</item>
-<item>
-<title>Ancient Dungeon</title>
-<link>https://store.steampowered.com/app/1125240/</link>
-<guid isPermaLink="false">1125240</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>Ancient Dungeon VR is a fast-paced roguelite dungeon crawler built for VR. Explore procedurally generated dungeons, slash enemies, collect loot, and unlock upgrades in immersive physics-based combat. Play solo or co-op with up to 4 players.</description>
-</item>
-<item>
-<title>Chief? About That File...</title>
-<link>https://store.steampowered.com/app/5156290/</link>
-<guid isPermaLink="false">5156290</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>A tidy-up game set in a 1990s police precinct. Inmates broke out and dumped 3,360 case files on the floor. Put every file back in its place at your own pace, and find out who sent them in to make this mess.</description>
 </item>
 <item>
 <title>Corner Cutters</title>
@@ -97,25 +104,11 @@
 <description>Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.</description>
 </item>
 <item>
-<title>Edge of Memories</title>
-<link>https://store.steampowered.com/app/2738170/</link>
-<guid isPermaLink="false">2738170</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>The population of Avaris is ravaged by the Corrosion, a terrible affliction that mutates all it infects into grotesque abominations. Play as Eline, a young nomad, and lead fierce battles alongside your allies to save the world from extinction.</description>
-</item>
-<item>
 <title>Edge of Memories - Legacy Costume Pack</title>
 <link>https://store.steampowered.com/app/3896600/</link>
 <guid isPermaLink="false">3896600</guid>
 <pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
 <description>Feeling nostalgic for your adventures on the Astryan continent? Return Ysoris and your faithful Nekaroo to their Edge of Eternity appearances!</description>
-</item>
-<item>
-<title>EVERYBODY'S GOLF HOT SHOTS</title>
-<link>https://store.steampowered.com/app/2730810/</link>
-<guid isPermaLink="false">2730810</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>Everybody’s favorite golf game series finally returns to the fairway! Hit the green with a variety of unique characters and courses in online and offline AND single and multiplayer modes!</description>
 </item>
 <item>
 <title>Fantasy Blacksmith Simulator</title>
@@ -130,13 +123,6 @@
 <guid isPermaLink="false">2421750</guid>
 <pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
 <description>&amp;quot;Gunman Contracts - Stand Alone&amp;quot; is an intense, action-movie inspired single player shooter created for VR and Non-VR. As a professional hitman, take on ruthless forces in the criminal underworld - one contract at a time.</description>
-</item>
-<item>
-<title>Hot Dogs, Horseshoes &amp; Hand Grenades</title>
-<link>https://store.steampowered.com/app/450540/</link>
-<guid isPermaLink="false">450540</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>Do you like hot dogs? How about horseshoes? Hand grenades? (everyone likes hand grenades) Anyway, we've got all that, and guns. SO MANY GUNS. So if you like ordnance, meat, and far too many groan-worthy puns, this is the VR sandbox game for you.</description>
 </item>
 <item>
 <title>HUNGER</title>
@@ -193,13 +179,6 @@
 <guid isPermaLink="false">5152560</guid>
 <pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
 <description>🥕Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Explore huge carrot fields, catch Mandrakes, and turn manual labor into harvesting automated system 🤖</description>
-</item>
-<item>
-<title>Suzerain Stories: The Neutral Lens</title>
-<link>https://store.steampowered.com/app/4515280/</link>
-<guid isPermaLink="false">4515280</guid>
-<pubDate>Fri, 04 Dec 2026 07:37:54 +0000</pubDate>
-<description>I am Ilias Moris, an aspiring investigative journalist in Kyrute, the world's diplomatic capital. As the host of The Neutral Lens, Geopolitico's groundbreaking news program, I navigate personal &amp;amp; professional challenges in a search for my place in a rapidly changing world. What story will you tell?</description>
 </item>
 <item>
 <title>Thief VR: Legacy of Shadow</title>
