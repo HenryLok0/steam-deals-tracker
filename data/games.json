@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:46:34+00:00",
+  "updated_at": "2026-12-05T11:24:01+00:00",
   "total_count": 5397,
   "active_count": 349,
   "games": [
@@ -10413,6 +10413,31 @@
           "currency": "USD",
           "original": 699,
           "final": 489
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3800,
+          "final": 2660
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 14800,
+          "final": 10300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 1750
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98500,
+          "final": 68900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 780000,
+          "final": 546000
         }
       },
       "review_hint": "Mixed<br>66% of the 21 user reviews for this game are positive.",
@@ -10427,7 +10452,7 @@
       "search_text": "farmed & dangerous farmed & dangerous not another farming game. plant by night, then defend your crops from dawn to dusk in a first-person roguelite shooter, solo or in 3-player online co-op. blast crop-hungry crows out of the sky with shotguns, turrets, air strikes and the occasional rpg. miss the truck's order and the run is over. action adventure casual indie simulation single-player multi-player co-op online co-op steam achievements steam cloud family sharing english mixed<br>66% of the 21 user reviews for this game are positive.",
       "first_seen": "2026-12-05T06:46:34+00:00",
       "last_seen": "2026-12-05T06:46:34+00:00",
-      "updated_at": "2026-12-05T06:46:34+00:00"
+      "updated_at": "2026-12-05T11:24:01+00:00"
     },
     {
       "app_id": 1732190,
@@ -13878,6 +13903,31 @@
           "currency": "USD",
           "original": 2499,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 15600,
+          "final": 12480
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 40800,
+          "final": 32600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 9200,
+          "final": 7360
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 280000,
+          "final": 224000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2700000,
+          "final": 2160000
         }
       },
       "review_hint": "Very Positive<br>88% of the 271 user reviews for this game are positive.",
@@ -13892,7 +13942,7 @@
       "search_text": "horse racing manager horse racing manager manage your own horse racing stables, breed and train future champions. compete across diverse tracks, balance finances, manage staff, and expand your reach in the world of horse racing. turn ambition into legacy, one choice at a time. indie racing rpg simulation sports strategy single-player steam achievements steam workshop dualshock controller support dualshock controller support dualsense controller support dualsense controller support partial controller support family sharing english french italian german spanish-spain czech finnish hungarian portuguese-brazil portuguese---portugal russian spanish-latin swedish japanese korean polish schinese thai tchinese turkish ukrainian very positive<br>88% of the 271 user reviews for this game are positive.",
       "first_seen": "2026-12-05T06:46:34+00:00",
       "last_seen": "2026-12-05T06:46:34+00:00",
-      "updated_at": "2026-12-05T06:46:34+00:00"
+      "updated_at": "2026-12-05T11:24:01+00:00"
     },
     {
       "app_id": 1602000,
@@ -19305,6 +19355,31 @@
           "currency": "USD",
           "original": 1699,
           "final": 1529
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8200,
+          "final": 7380
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 29800,
+          "final": 26800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5800,
+          "final": 5220
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 341000,
+          "final": 306900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1900000,
+          "final": 1710000
         }
       },
       "review_hint": "",
@@ -19319,7 +19394,7 @@
       "search_text": "moonlight cornelia moonlight cornelia akane riho’s peaceful student life changes when she awakens as the magical girl moonlight cornelia. switch between school exploration and real-time combo battles, customize skills and crests, bond with companions, and stop the demon queen’s revival. adventure indie rpg single-player steam cloud family sharing japanese english schinese",
       "first_seen": "2026-12-05T06:46:34+00:00",
       "last_seen": "2026-12-05T06:46:34+00:00",
-      "updated_at": "2026-12-05T06:46:34+00:00"
+      "updated_at": "2026-12-05T11:24:01+00:00"
     },
     {
       "app_id": 1971870,
@@ -31700,6 +31775,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 674
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8800,
+          "final": 3960
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 25900,
+          "final": 11600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5300,
+          "final": 2385
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 76500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1610000,
+          "final": 724000
         }
       },
       "review_hint": "Very Positive<br>94% of the 2,069 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -31714,7 +31814,7 @@
       "search_text": "the darkside detective the darkside detective grab your trench coat, tune your sixth sense and join the darkside division as they investigate the outright bizarre, the downright dangerous and the confusing cases of twin lakes. flesh-hungry tentacles, mafian zombies, and the occasional missing sock are no match for the darkside detective. adventure casual indie single-player steam achievements full controller support steam trading cards camera comfort custom volume controls mouse only option playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime steam cloud family sharing english french german spanish-spain schinese very positive<br>94% of the 2,069 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-05T06:46:34+00:00",
       "last_seen": "2026-12-05T06:46:34+00:00",
-      "updated_at": "2026-12-05T06:46:34+00:00"
+      "updated_at": "2026-12-05T11:24:01+00:00"
     },
     {
       "app_id": 641990,
@@ -33366,6 +33466,31 @@
           "currency": "USD",
           "original": 1299,
           "final": 844
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8300,
+          "final": 5395
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 23800,
+          "final": 15400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5200,
+          "final": 3380
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 150000,
+          "final": 97500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1300000,
+          "final": 845000
         }
       },
       "review_hint": "Very Positive<br>88% of the 808 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -33380,7 +33505,7 @@
       "search_text": "tinkerlands tinkerlands explore, craft, and fight your way through uncharted islands — solo or with up to 4 players in co-op! tinkerlands is an exciting survival adventure where you will build your settlement, craft useful tools to survive, and even use magic! action adventure casual indie rpg simulation strategy early access single-player multi-player co-op online co-op steam achievements dualshock controller support dualshock controller support dualsense controller support dualsense controller support partial controller support steam cloud family sharing english french german spanish-spain korean portuguese-brazil russian schinese tchinese japanese very positive<br>88% of the 808 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-05T06:46:34+00:00",
       "last_seen": "2026-12-05T06:46:34+00:00",
-      "updated_at": "2026-12-05T06:46:34+00:00"
+      "updated_at": "2026-12-05T11:24:01+00:00"
     },
     {
       "app_id": 508440,
