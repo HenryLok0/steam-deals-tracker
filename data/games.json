@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:34:15+00:00",
+  "updated_at": "2026-12-06T11:15:10+00:00",
   "total_count": 5405,
   "active_count": 348,
   "games": [
@@ -4408,6 +4408,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 15700,
+          "final": 6280
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 61800,
+          "final": 24700
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7000,
+          "final": 2800
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 330000,
+          "final": 132000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2260000,
+          "final": 904000
         }
       },
       "review_hint": "Mostly Positive<br>76% of the 1,215 user reviews for this game are positive.",
@@ -4422,7 +4447,7 @@
       "search_text": "contra anniversary collection contra anniversary collection the contra anniversary collection brings this classic run and gun franchise back to modern platforms and a new generation of gamers. action single-player multi-player co-op shared/split screen co-op shared/split screen steam achievements full controller support gamepad recommended keyboard only option save anytime remote play together family sharing english japanese mostly positive<br>76% of the 1,215 user reviews for this game are positive.",
       "first_seen": "2026-12-06T06:34:15+00:00",
       "last_seen": "2026-12-06T06:34:15+00:00",
-      "updated_at": "2026-12-06T06:34:15+00:00"
+      "updated_at": "2026-12-06T11:15:10+00:00"
     },
     {
       "app_id": 2235020,
@@ -10023,6 +10048,31 @@
           "currency": "USD",
           "original": 1200,
           "final": 960
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6375,
+          "final": 5100
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 22900,
+          "final": 18300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4158,
+          "final": 3326
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170900,
+          "final": 136700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1339000,
+          "final": 1071000
         }
       },
       "review_hint": "Positive<br>85% of the 21 user reviews for this game are positive.",
@@ -10037,7 +10087,7 @@
       "search_text": "experiment 15 experiment 15 experiment 15 is a two-player online co-op psychological horror puzzle game where you share control of a single body. one controls the body, the other the mind. communicate, combine what each of you can perceive, and survive a series of disturbing experiments. adventure indie early access multi-player co-op online co-op steam achievements custom volume controls #category_playable_at_your_own_pace playable without timed input stereo sound subtitle options surround sound steam cloud family sharing english positive<br>85% of the 21 user reviews for this game are positive.",
       "first_seen": "2026-12-06T06:34:15+00:00",
       "last_seen": "2026-12-06T06:34:15+00:00",
-      "updated_at": "2026-12-06T06:34:15+00:00"
+      "updated_at": "2026-12-06T11:15:10+00:00"
     },
     {
       "app_id": 2276980,
@@ -10115,6 +10165,31 @@
           "currency": "USD",
           "original": 799,
           "final": 239
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5200,
+          "final": 1560
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15200,
+          "final": 4500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3300,
+          "final": 990
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 92000,
+          "final": 27600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 890000,
+          "final": 267000
         }
       },
       "review_hint": "Very Positive<br>89% of the 1,604 user reviews for this game are positive.",
@@ -10129,7 +10204,7 @@
       "search_text": "faceminer faceminer build a biometric data harvesting empire from scratch in faceminer, the hardcore thriller clicker set in 1999. classify data, upgrade mining infrastructure, and scale up your a.i. surveillance empire to obscene ends in this creepy narrative-driven incremental management sim with a dystopian twist. action indie simulation strategy single-player multi-player pvp online pvp co-op online co-op steam achievements full controller support steam trading cards steam workshop adjustable text size custom volume controls adjustable difficulty save anytime steam input api support steam cloud family sharing english portuguese-brazil russian spanish-latin german japanese schinese french polish spanish-spain italian korean tchinese turkish belarusian very positive<br>89% of the 1,604 user reviews for this game are positive.",
       "first_seen": "2026-12-06T06:34:15+00:00",
       "last_seen": "2026-12-06T06:34:15+00:00",
-      "updated_at": "2026-12-06T06:34:15+00:00"
+      "updated_at": "2026-12-06T11:15:10+00:00"
     },
     {
       "app_id": 1151340,
@@ -36602,6 +36677,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 19000,
+          "final": 3800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 74000,
+          "final": 14800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 15100,
+          "final": 3020
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 547800,
+          "final": 109500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2667000,
+          "final": 533000
         }
       },
       "review_hint": "Mostly Positive<br>72% of the 1,088 user reviews for this game are positive.",
@@ -36616,7 +36716,7 @@
       "search_text": "zone of the enders the 2nd runner : m∀rs / アヌビス ゾーン・オブ・エンダーズ : マーズ zone of the enders the 2nd runner : m∀rs / アヌビス ゾーン・オブ・エンダーズ : マーズ zone of the enders the 2nd runner - m∀rs remastered in 4k and full vr. enter orbital frame jehuty's cockpit and fly through martian skies! action single-player multi-player pvp shared/split screen pvp steam achievements vr supported partial controller support steam cloud family sharing japanese english french italian german spanish-spain mostly positive<br>72% of the 1,088 user reviews for this game are positive.",
       "first_seen": "2026-12-06T06:34:15+00:00",
       "last_seen": "2026-12-06T06:34:15+00:00",
-      "updated_at": "2026-12-06T06:34:15+00:00"
+      "updated_at": "2026-12-06T11:15:10+00:00"
     },
     {
       "app_id": 1059220,
