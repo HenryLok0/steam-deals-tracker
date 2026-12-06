@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:03:42+00:00",
+  "updated_at": "2026-12-06T22:09:56+00:00",
   "total_count": 5406,
   "active_count": 348,
   "games": [
@@ -14383,6 +14383,31 @@
           "currency": "USD",
           "original": 2499,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 13500,
+          "final": 10800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 42800,
+          "final": 34200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8700,
+          "final": 6960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 350000,
+          "final": 280000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2800000,
+          "final": 2240000
         }
       },
       "review_hint": "Positive<br>89% of the 19 user reviews for this game are positive.",
@@ -14397,7 +14422,7 @@
       "search_text": "jibbers jibbers physics-driven ski game with fully simulated bodies and flexible skis. no trick buttons. control, timing, and motion earn every move. full customization, tunable physics, community maps, multiplayer. indie simulation sports single-player multi-player co-op online co-op lan co-op gamepad recommended partial controller support family sharing english positive<br>89% of the 19 user reviews for this game are positive.",
       "first_seen": "2026-12-06T20:03:42+00:00",
       "last_seen": "2026-12-06T20:03:42+00:00",
-      "updated_at": "2026-12-06T20:03:42+00:00"
+      "updated_at": "2026-12-06T22:09:56+00:00"
     },
     {
       "app_id": 2958130,
