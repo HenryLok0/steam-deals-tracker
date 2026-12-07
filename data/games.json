@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:03:52+00:00",
+  "updated_at": "2026-12-07T12:28:06+00:00",
   "total_count": 5408,
   "active_count": 347,
   "games": [
@@ -14569,6 +14569,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 499
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8900,
+          "final": 2225
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 28100,
+          "final": 7000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 6800,
+          "final": 1700
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 198000,
+          "final": 49500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2050000,
+          "final": 512000
         }
       },
       "review_hint": "Very Positive<br>90% of the 3,567 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -14583,7 +14608,7 @@
       "search_text": "invisible, inc. invisible, inc. take control of invisible's agents in the field and infiltrate the world's most dangerous corporations. stealth, precision, and teamwork are essential in high-stakes, high-profit missions, where every move may cost an agent their life. action indie strategy single-player steam achievements steam trading cards steam cloud remote play on tablet family sharing english very positive<br>90% of the 3,567 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-07T07:03:52+00:00",
       "last_seen": "2026-12-07T07:03:52+00:00",
-      "updated_at": "2026-12-07T07:03:52+00:00"
+      "updated_at": "2026-12-07T12:28:06+00:00"
     },
     {
       "app_id": 4314170,
@@ -31498,6 +31523,31 @@
           "currency": "USD",
           "original": 899,
           "final": 629
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5800,
+          "final": 4060
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 17200,
+          "final": 12000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3600,
+          "final": 2520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 100000,
+          "final": 70000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 990000,
+          "final": 693000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 960 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -31512,7 +31562,7 @@
       "search_text": "the baby in yellow the baby in yellow you've got a new babysitting job, and things are taking a turn for the weird. feed him, read him a bedtime story, and try not to fall into his dreams. how long can you stay in control? adventure indie simulation early access single-player steam achievements steam cloud family sharing english french italian german spanish-spain japanese portuguese-brazil russian thai vietnamese dutch polish turkish filipino hindi indonesian malay spanish-latin overwhelmingly positive<br>96% of the 960 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-07T07:03:52+00:00",
       "last_seen": "2026-12-07T07:03:52+00:00",
-      "updated_at": "2026-12-07T07:03:52+00:00"
+      "updated_at": "2026-12-07T12:28:06+00:00"
     },
     {
       "app_id": 3751260,
