@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:53:35+00:00",
+  "updated_at": "2026-12-09T01:04:31+00:00",
   "total_count": 5437,
   "active_count": 350,
   "games": [
@@ -2079,6 +2079,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 17800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 126000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 990000
         }
       },
       "review_hint": "Positive<br>96% of the 27 user reviews for this game are positive.",
@@ -2093,7 +2118,7 @@
       "search_text": "blood of rome blood of rome lead a roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. evolve your troops, strengthen your general, and build an unstoppable army. conquer for rome. action indie rpg strategy single-player multi-player co-op online co-op steam achievements full controller support adjustable text size camera comfort custom volume controls adjustable difficulty playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil portuguese---portugal russian schinese spanish-latin tchinese ukrainian positive<br>96% of the 27 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 4414620,
@@ -8749,6 +8774,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 10500,
+          "final": 8925
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 34800,
+          "final": 29500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7000,
+          "final": 5950
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 280000,
+          "final": 238000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2250000,
+          "final": 1912000
         }
       },
       "review_hint": "",
@@ -8763,7 +8813,7 @@
       "search_text": "edenfall: legacy of the first wardens edenfall: legacy of the first wardens unveil a mystical action-adventure where you shift between human, wolf, raccoon, and raven. weave fluid combos across forms, purge corruption, and awaken the land’s lost beauty. together with your spirit fox companion, embark on a soulbound journey of transformation, memory, and inner peace. action adventure indie rpg single-player steam achievements full controller support custom volume controls adjustable difficulty playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound stats family sharing english german french spanish-spain portuguese-brazil japanese",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 3896600,
@@ -8925,6 +8975,31 @@
           "currency": "USD",
           "original": 2399,
           "final": 2039
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 13500,
+          "final": 11475
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 42800,
+          "final": 36300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8700,
+          "final": 7395
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 350000,
+          "final": 297500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2800000,
+          "final": 2380000
         }
       },
       "review_hint": "",
@@ -8939,7 +9014,7 @@
       "search_text": "elements destiny elements destiny unleash the power of the elements and face your destiny. elements destiny is a 2d fantasy rpg with pixelated retro visuals. embark on an emotional journey and experience a deep story, challenging turn-based combat, handcrafted artwork, and an epic soundtrack! adventure indie rpg single-player steam achievements full controller support captions available custom volume controls adjustable difficulty keyboard only option playable without timed input dualshock controller support dualsense controller support stereo sound family sharing german english",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 359320,
@@ -11533,6 +11608,31 @@
           "currency": "USD",
           "original": 699,
           "final": 629
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3800,
+          "final": 3420
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 13800,
+          "final": 12400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2400,
+          "final": 2160
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 72000,
+          "final": 64800
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 750000,
+          "final": 675000
         }
       },
       "review_hint": "Positive<br>84% of the 32 user reviews for this game are positive.",
@@ -11547,7 +11647,7 @@
       "search_text": "gunfire reborn - lunar melody gunfire reborn - lunar melody the lunar melody is arriving!two new heroes [lang yao] and [loong] are ready to join the adventure with you.meanwhile, melody in the clouds and moonlight on the sea forge four new weapons: [firefly], [red prime], [wolfbrush], [meltpaint]. action adventure indie rpg single-player multi-player co-op online co-op downloadable content steam achievements full controller support steam trading cards dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud remote play on phone remote play on tablet family sharing english schinese tchinese spanish-latin spanish-spain german russian japanese portuguese---portugal portuguese-brazil thai vietnamese korean french italian turkish polish indonesian positive<br>84% of the 32 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 3063250,
@@ -12882,6 +12982,31 @@
           "currency": "USD",
           "original": 999,
           "final": 499
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7500,
+          "final": 3750
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 27800,
+          "final": 13900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3600,
+          "final": 1800
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98000,
+          "final": 49000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1050000,
+          "final": 525000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 603 user reviews for this game are positive.",
@@ -12896,7 +13021,7 @@
       "search_text": "hollow knight - official soundtrack hollow knight - official soundtrack the hollow knight official soundtrack is composed by christopher larkin. action adventure indie single-player additional high-quality audio steam achievements full controller support steam trading cards steam cloud english overwhelmingly positive<br>96% of the 603 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 1030300,
@@ -13047,6 +13172,31 @@
           "currency": "USD",
           "original": 1199,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7800,
+          "final": 5850
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 22600,
+          "final": 16900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4800,
+          "final": 3600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 90000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1350000,
+          "final": 1012000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>95% of the 526 user reviews for this game are positive.",
@@ -13061,7 +13211,7 @@
       "search_text": "hollow knight: silksong - official soundtrack hollow knight: silksong - official soundtrack journey the fabled lands of hollow knight: silksong across 53 stunning orchestral tracks. overwhelmingly positive<br>95% of the 526 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 4167640,
@@ -15850,6 +16000,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 15999,
+          "final": 14399
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 64200,
+          "final": 57800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 13599,
+          "final": 12239
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 329900,
+          "final": 296900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3040000,
+          "final": 2736000
         }
       },
       "review_hint": "",
@@ -15864,7 +16039,7 @@
       "search_text": "le mans ultimate - us track pack 3 le mans ultimate - us track pack 3 us track pack 3 - including watkins glen and indianapolis motor speedway racing simulation sports single-player multi-player pvp online pvp downloadable content adjustable difficulty partial controller support family sharing english french italian german spanish-spain schinese japanese korean polish portuguese-brazil",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 1969370,
@@ -24589,6 +24764,31 @@
           "currency": "USD",
           "original": 3499,
           "final": 2974
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 18500,
+          "final": 15725
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 58800,
+          "final": 49900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 11800,
+          "final": 10030
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 495000,
+          "final": 420700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3900000,
+          "final": 3315000
         }
       },
       "review_hint": "",
@@ -24603,7 +24803,7 @@
       "search_text": "rule of iron: dark age rule of iron: dark age a medieval strategy game in two layers: a turn-based campaign where you run cities, populations and armies, and real-time battles where you command tens of thousands of individually simulated soldiers. wherever possible, outcomes come from simulation instead of stats. action simulation strategy single-player camera comfort color alternatives custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input stereo sound steam cloud family sharing english german russian french",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 1643320,
@@ -27049,6 +27249,31 @@
           "currency": "USD",
           "original": 1299,
           "final": 649
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8300,
+          "final": 4150
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 23800,
+          "final": 11900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5200,
+          "final": 2600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 150000,
+          "final": 75000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1450000,
+          "final": 725000
         }
       },
       "review_hint": "Mixed<br>59% of the 320 user reviews for this game are positive.",
@@ -27063,7 +27288,7 @@
       "search_text": "solasta: crown of the magister - lost valley solasta: crown of the magister - lost valley escape from lost valley in this brand new level 1 to 12 campaign that will take your new party into the long forgotten lands of the dominion. ruled with an iron fist by the tyrant orenetis, your arrival will light a fuse under this political powder keg! adventure indie rpg strategy single-player multi-player co-op online co-op cross-platform multiplayer downloadable content steam achievements full controller support steam workshop steam cloud includes level editor family sharing english french german schinese portuguese-brazil russian mixed<br>59% of the 320 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 2100431,
@@ -27322,6 +27547,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6100,
+          "final": 5490
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 21600,
+          "final": 19400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3780
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 135000,
+          "final": 121500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1050000,
+          "final": 945000
         }
       },
       "review_hint": "",
@@ -27336,7 +27586,7 @@
       "search_text": "something is wrong with the library something is wrong with the library shelve hundreds of real books in a library haunted by blood and meat. a spooky narrative organizing simulator by the studio behind i am your beast and clickolding. simulation single-player steam achievements full controller support steam trading cards captions available custom volume controls #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime stereo sound surround sound steam cloud family sharing english",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 2646460,
@@ -27705,6 +27955,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 12500,
+          "final": 5000
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 32800,
+          "final": 13100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7600,
+          "final": 3040
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 230000,
+          "final": 92000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2150000,
+          "final": 860000
         }
       },
       "review_hint": "Very Positive<br>84% of the 687 user reviews for this game are positive.",
@@ -27719,7 +27994,7 @@
       "search_text": "spirittea spirittea hey human, we've got problems! this town is crawling with troublesome spirits, and you're the only one who can see them. you'd better get that old bathhouse up and running, maybe that'll help them chill out! adventure rpg simulation single-player steam achievements full controller support gamepad recommended steam cloud family sharing english french german japanese korean schinese italian spanish-spain very positive<br>84% of the 687 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 4452700,
@@ -32251,6 +32526,31 @@
           "currency": "USD",
           "original": 1199,
           "final": 1079
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6500,
+          "final": 5850
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 23800,
+          "final": 21400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4800,
+          "final": 4320
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 153000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1350000,
+          "final": 1215000
         }
       },
       "review_hint": "Mixed<br>57% of the 14 user reviews for this game are positive.",
@@ -32265,7 +32565,7 @@
       "search_text": "thehunter: call of the wild™ - texas hunting reserve thehunter: call of the wild™ - texas hunting reserve explore the canyons, plains, meadows, and hills of the texas hunting reserve. hunt a rich roster of antlered and horned species and build a trophy collection unique to texas. adventure simulation sports single-player multi-player co-op online co-op downloadable content steam achievements full controller support in-app purchases steam cloud family sharing english french german portuguese-brazil russian spanish-spain czech polish schinese japanese mixed<br>57% of the 14 user reviews for this game are positive.",
       "first_seen": "2026-12-08T17:53:35+00:00",
       "last_seen": "2026-12-08T17:53:35+00:00",
-      "updated_at": "2026-12-08T17:53:35+00:00"
+      "updated_at": "2026-12-09T01:04:31+00:00"
     },
     {
       "app_id": 2133760,
