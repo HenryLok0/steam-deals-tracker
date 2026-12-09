@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:27:23+00:00",
+  "updated_at": "2026-12-09T15:48:22+00:00",
   "total_count": 5441,
   "active_count": 348,
   "games": [
@@ -1916,6 +1916,31 @@
           "currency": "USD",
           "original": 999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4400
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 15800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 2800
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 112000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 880000
         }
       },
       "review_hint": "Positive<br>100% of the 21 user reviews for this game are positive.",
@@ -1930,7 +1955,7 @@
       "search_text": "barnburners barnburners old school 5 on 5 arcade hockey! lay big hits and score top shelf! pick from 24 teams, build your franchise, create your own pro, or play against your friends locally or online! action indie sports early access single-player multi-player pvp online pvp shared/split screen pvp co-op shared/split screen co-op shared/split screen steam achievements full controller support camera comfort #category_contrast_controls custom volume controls adjustable difficulty gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam input api support steam cloud remote play on tv remote play together family sharing english positive<br>100% of the 21 user reviews for this game are positive.",
       "first_seen": "2026-12-09T03:27:23+00:00",
       "last_seen": "2026-12-09T03:27:23+00:00",
-      "updated_at": "2026-12-09T03:27:23+00:00"
+      "updated_at": "2026-12-09T15:48:22+00:00"
     },
     {
       "app_id": 602960,
@@ -2529,6 +2554,31 @@
           "currency": "USD",
           "original": 799,
           "final": 639
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 12600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2240
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 92000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 716000
         }
       },
       "review_hint": "Mixed<br>63% of the 11 user reviews for this game are positive.",
@@ -2543,7 +2593,7 @@
       "search_text": "beyond the blight beyond the blight a short first person, 2.5d incremental dungeon-crawler where you loot, upgrade, and grow stronger on the quest to find and defeat the source of the blight. casual indie simulation single-player steam achievements camera comfort custom volume controls #category_playable_at_your_own_pace playable without timed input stereo sound surround sound steam cloud family sharing english french german japanese korean polish schinese mixed<br>63% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-09T03:27:23+00:00",
       "last_seen": "2026-12-09T03:27:23+00:00",
-      "updated_at": "2026-12-09T03:27:23+00:00"
+      "updated_at": "2026-12-09T15:48:22+00:00"
     },
     {
       "app_id": 4421010,
@@ -32148,6 +32198,31 @@
           "currency": "USD",
           "original": 599,
           "final": 449
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3900,
+          "final": 2925
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 11800,
+          "final": 8800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2600,
+          "final": 1950
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70000,
+          "final": 52500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 670000,
+          "final": 502000
         }
       },
       "review_hint": "Very Positive<br>80% of the 61 user reviews for this game are positive.",
@@ -32162,7 +32237,7 @@
       "search_text": "thehunter: call of the wild™ - multi-class weapon pack thehunter: call of the wild™ - multi-class weapon pack from small to big game, the multi-class weapon pack gears you up for every hunt. carefully balanced for all levels of mastery, it’s perfect for building your personal go-to loadout. adventure simulation sports single-player multi-player co-op online co-op downloadable content steam achievements full controller support in-app purchases steam cloud family sharing english french german portuguese-brazil russian spanish-spain czech polish schinese japanese very positive<br>80% of the 61 user reviews for this game are positive.",
       "first_seen": "2026-12-09T03:27:23+00:00",
       "last_seen": "2026-12-09T03:27:23+00:00",
-      "updated_at": "2026-12-09T03:27:23+00:00"
+      "updated_at": "2026-12-09T15:48:22+00:00"
     },
     {
       "app_id": 4467980,
@@ -32534,6 +32609,31 @@
           "currency": "USD",
           "original": 399,
           "final": 359
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2300,
+          "final": 2070
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 8600,
+          "final": 7700
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1500,
+          "final": 1350
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 56000,
+          "final": 50400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 445000,
+          "final": 400000
         }
       },
       "review_hint": "",
@@ -32548,7 +32648,7 @@
       "search_text": "thrifty business: community garden thrifty business: community garden time to touch some grass! meet six new regulars, host two new community events and explore garden-themed decorations and articles to sell in your shop. casual simulation single-player downloadable content camera comfort playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound partial controller support steam cloud family sharing english french german spanish-spain japanese korean portuguese-brazil schinese tchinese",
       "first_seen": "2026-12-09T03:27:23+00:00",
       "last_seen": "2026-12-09T03:27:23+00:00",
-      "updated_at": "2026-12-09T03:27:23+00:00"
+      "updated_at": "2026-12-09T15:48:22+00:00"
     },
     {
       "app_id": 2133760,
