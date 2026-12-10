@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T13:43:37+00:00",
+  "updated_at": "2026-12-10T17:32:49+00:00",
   "total_count": 5468,
   "active_count": 348,
   "games": [
@@ -400,6 +400,31 @@
           "currency": "USD",
           "original": 1799,
           "final": 1583
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 9500,
+          "final": 8360
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 31800,
+          "final": 27900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5500,
+          "final": 4840
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 255000,
+          "final": 224400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2000000,
+          "final": 1760000
         }
       },
       "review_hint": "Mostly Positive<br>77% of the 83 user reviews for this game are positive.",
@@ -414,7 +439,7 @@
       "search_text": "abyssal lapidary abyssal lapidary a gothic management sim set in a victorian-inspired underground metropolis. appraise raw ores, cut exquisite gems, and craft unique jewellery for strange clients. some stones are worth a fortune. others stare back. indie rpg simulation single-player steam achievements steam workshop camera comfort color alternatives custom volume controls playable without timed input save anytime stereo sound surround sound steam cloud family sharing english schinese tchinese french german spanish-spain japanese korean russian portuguese-brazil mostly positive<br>77% of the 83 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 1385380,
@@ -1184,6 +1209,31 @@
           "currency": "USD",
           "original": 3999,
           "final": 2999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 24900,
+          "final": 18675
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 99000,
+          "final": 74200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 12800,
+          "final": 9600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 498000,
+          "final": 373500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4680000,
+          "final": 3510000
         }
       },
       "review_hint": "Mixed<br>69% of the 243 user reviews for this game are positive.",
@@ -1198,7 +1248,7 @@
       "search_text": "another eden begins another eden begins embark on a time-traveling rpg adventure featuring command battles presented by masato kato, creator of numerous rpg classics. with new game+, embark on a new adventure with your upgraded characters and discover more than 10 different endings. rpg single-player steam achievements full controller support gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam input api support steam cloud stats family sharing english schinese tchinese japanese korean mixed<br>69% of the 243 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 4558510,
@@ -5163,6 +5213,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 449
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 18700,
+          "final": 2805
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 48800,
+          "final": 7300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 10800,
+          "final": 1620
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 340000,
+          "final": 51000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3200000,
+          "final": 480000
         }
       },
       "review_hint": "Mostly Positive<br>73% of the 1,351 user reviews for this game are positive.",
@@ -5177,7 +5252,7 @@
       "search_text": "city of gangsters city of gangsters in this management tycoon game, you’ll start a criminal operation from nothing and grow it into a well-oiled money machine! build speakeasies and illegal distilleries. manage production chains and resource distribution. leverage favors, chase down debtors, and bribe the police to look the other way. simulation strategy single-player steam achievements steam cloud family sharing english french german spanish-spain russian schinese mostly positive<br>73% of the 1,351 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 1903340,
@@ -10109,6 +10184,31 @@
           "currency": "USD",
           "original": 3499,
           "final": 2449
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 21800,
+          "final": 15260
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 56600,
+          "final": 39600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 12800,
+          "final": 8960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 495000,
+          "final": 346500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3750000,
+          "final": 2625000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>98% of the 694 user reviews for this game are positive.",
@@ -10123,7 +10223,7 @@
       "search_text": "fantasy maiden wars - dream of the stray dreamer - fantasy maiden wars - dream of the stray dreamer - command a legion of more than 70 beloved touhou project heroines on an expansive quest to uncover the cause of mysterious incidents blossoming throughout gensokyo. deploy units on grid-based maps to battle monsters with flashy spell cards, and conquer each stage with strategic mastery. indie rpg simulation single-player steam achievements custom volume controls adjustable difficulty playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support partial controller support steam cloud family sharing english japanese overwhelmingly positive<br>98% of the 694 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 3124540,
@@ -16162,6 +16262,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 499
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8900,
+          "final": 2225
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 31800,
+          "final": 7900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7000,
+          "final": 1750
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 205000,
+          "final": 51200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2050000,
+          "final": 512000
         }
       },
       "review_hint": "Very Positive<br>86% of the 2,570 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -16176,7 +16301,7 @@
       "search_text": "lake lake it's 1986 - meredith weiss takes a break from her career in the big city to deliver mail in her hometown. how will she experience two weeks in beautiful providence oaks, with its iconic lake and quirky community? and what will she do next? it's up to you. adventure indie single-player steam achievements full controller support captions available steam cloud family sharing english german schinese french spanish-spain japanese russian portuguese-brazil turkish italian hungarian very positive<br>86% of the 2,570 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 2399420,
@@ -17258,6 +17383,31 @@
           "currency": "USD",
           "original": 799,
           "final": 719
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3960
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 14200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 2250
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 103500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 805000
         }
       },
       "review_hint": "",
@@ -17272,7 +17422,7 @@
       "search_text": "magicraft mechanic city magicraft mechanic city robots invented humans, only to initiate a purge out of fear they'd become too smart? answer survivor t8000's call for vengeance in magicraft's brand-new endless mode dlc, mechanical city! action adventure indie rpg single-player downloadable content steam achievements full controller support #category_contrast_controls custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support subtitle options steam cloud family sharing english schinese tchinese japanese german russian korean italian turkish czech polish swedish portuguese-brazil french spanish-spain",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 5167550,
@@ -17985,6 +18135,31 @@
           "currency": "USD",
           "original": 4499,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 25500,
+          "final": 5100
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 77000,
+          "final": 15400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 15300,
+          "final": 3060
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 555000,
+          "final": 111000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4600000,
+          "final": 920000
         }
       },
       "review_hint": "Mixed<br>64% of the 2,370 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -17999,7 +18174,7 @@
       "search_text": "men of war ii men of war ii experience warfare like never before! men of war ii, the anticipated sequel to the highly acclaimed rts franchise is here with all-new units, locations, campaigns, game modes and true trademarks of the series: historical fidelity and action-filled gameplay on the eastern and western fronts of wwii. action simulation strategy single-player multi-player pvp online pvp co-op online co-op cross-platform multiplayer steam achievements steam trading cards steam workshop steam cloud includes level editor family sharing english russian french german spanish-spain japanese korean polish portuguese-brazil schinese turkish ukrainian mixed<br>64% of the 2,370 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 244450,
@@ -18067,6 +18242,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 449
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 17200,
+          "final": 2580
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 56100,
+          "final": 8400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 10900,
+          "final": 1635
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 385000,
+          "final": 57700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3100000,
+          "final": 465000
         }
       },
       "review_hint": "Very Positive<br>91% of the 16,668 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -18081,7 +18281,7 @@
       "search_text": "men of war: assault squad 2 men of war: assault squad 2 men of war: assault squad 2 expands the real-time tactics series with new skirmish missions, massive multiplayer battles, enhanced visuals, improved ai, and full direct control. command five factions across 65 maps, 250 vehicles, and 200 soldiers in one of the most detailed wwii rts experiences. action simulation strategy single-player multi-player pvp online pvp lan pvp co-op online co-op lan co-op steam achievements steam trading cards steam workshop steam cloud stats steam leaderboards includes level editor family sharing english german russian french italian spanish-spain polish turkish schinese very positive<br>91% of the 16,668 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 686060,
@@ -20387,6 +20587,31 @@
           "currency": "USD",
           "original": 699,
           "final": 489
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4200,
+          "final": 2940
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15900,
+          "final": 11100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2900,
+          "final": 2030
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 90500,
+          "final": 63300
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 760000,
+          "final": 532000
         }
       },
       "review_hint": "",
@@ -20401,7 +20626,7 @@
       "search_text": "one billion ducks one billion ducks an incremental journey about duck hunting with your canine companions. shoot rare ducks, sell them, upgrade your abilities, and collect one billion ducks to combat world hunger! simulation single-player steam achievements camera comfort color alternatives custom volume controls playable without timed input save anytime stereo sound steam cloud family sharing english italian german spanish-spain czech japanese polish portuguese-brazil russian schinese tchinese french korean turkish",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 2638890,
@@ -21017,6 +21242,31 @@
           "currency": "USD",
           "original": 999,
           "final": 799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6100,
+          "final": 4880
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 21600,
+          "final": 17200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3360
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 135000,
+          "final": 108000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1050000,
+          "final": 840000
         }
       },
       "review_hint": "",
@@ -21031,7 +21281,7 @@
       "search_text": "paperworks paperworks scan books, shred the originals, and burn humanity's knowledge for cash in this first-person incremental game. upgrade machines and automate your work—but why is the office empty, and who's giving orders through the terminals? uncover the conspiracy before humanity burns. action casual simulation early access single-player steam achievements steam cloud family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil portuguese---portugal schinese spanish-latin tchinese turkish czech hungarian thai ukrainian vietnamese",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 5046870,
@@ -21098,6 +21348,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2700,
+          "final": 2160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10800,
+          "final": 8600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70500,
+          "final": 56400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Mostly Positive<br>77% of the 18 user reviews for this game are positive.",
@@ -21112,7 +21387,7 @@
       "search_text": "path of broken builds path of broken builds you don't control the hero. you control the skill tree. grow an endless, procedural passive tree in real time while your hero fights the dungeon alone — every point you spend lands as a hit. chain keystones and ultimates into a build broken enough to break the game itself. indie rpg strategy single-player steam achievements adjustable text size custom volume controls mouse only option playable without timed input stereo sound steam cloud family sharing english french italian german spanish-spain tchinese schinese korean polish portuguese-brazil turkish ukrainian czech japanese russian mostly positive<br>77% of the 18 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 3808690,
@@ -30266,6 +30541,31 @@
           "currency": "USD",
           "original": 499,
           "final": 324
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2145
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10200,
+          "final": 6600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1599,
+          "final": 1039
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 54900,
+          "final": 35600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 364000
         }
       },
       "review_hint": "Very Positive<br>88% of the 109 user reviews for this game are positive.",
@@ -30280,7 +30580,7 @@
       "search_text": "the king is watching: crowns of history the king is watching: crowns of history play as cleopatra, taizong of tang, and xerxes, three legendary-inspired rulers with radically different playstyles. master death and rebirth, dominate with devastating defenses, or risk everything for overwhelming power. indie strategy single-player downloadable content steam achievements steam cloud family sharing english german spanish-spain russian schinese french korean japanese polish portuguese-brazil very positive<br>88% of the 109 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 5603320,
@@ -35362,6 +35662,31 @@
           "currency": "USD",
           "original": 3999,
           "final": 3599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 21000,
+          "final": 18900
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 66800,
+          "final": 60100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 13800,
+          "final": 12420
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 565000,
+          "final": 508500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4500000,
+          "final": 4050000
         }
       },
       "review_hint": "",
@@ -35376,7 +35701,7 @@
       "search_text": "winter resort simulator 3 winter resort simulator 3 run your own ski resort in winter resort simulator 3. operate ropeways, groom slopes and manage snow. explore the biggest world in the series alone or with friends. whether you're operating lifts, grooming slopes, or preparing for the next busy season, wrs 3 puts you in charge of the mountain. simulation single-player multi-player co-op online co-op steam achievements full controller support steam cloud family sharing english german french italian spanish-spain portuguese-brazil schinese",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 4484810,
@@ -35431,6 +35756,31 @@
           "currency": "USD",
           "original": 599,
           "final": 479
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2640
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 12800,
+          "final": 10200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 1760
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 84500,
+          "final": 67600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 670000,
+          "final": 536000
         }
       },
       "review_hint": "Positive<br>100% of the 25 user reviews for this game are positive.",
@@ -35445,7 +35795,7 @@
       "search_text": "winter whiskers winter whiskers in this short, cozy snow-cleaning adventure, help bring winterlight harbor back to life after a sudden blizzard! vacuum up snow, turn it into steam, and power the town. melt icy paths, help your neighbors, and prepare for the winter festival! casual indie simulation single-player steam achievements full controller support camera comfort custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english positive<br>100% of the 25 user reviews for this game are positive.",
       "first_seen": "2026-12-10T13:43:37+00:00",
       "last_seen": "2026-12-10T13:43:37+00:00",
-      "updated_at": "2026-12-10T13:43:37+00:00"
+      "updated_at": "2026-12-10T17:32:49+00:00"
     },
     {
       "app_id": 2262630,
