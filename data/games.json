@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:00:20+00:00",
+  "updated_at": "2026-12-11T18:55:41+00:00",
   "total_count": 5491,
   "active_count": 350,
   "games": [
@@ -164,6 +164,31 @@
           "currency": "USD",
           "original": 799,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3300
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 11800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2100
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 86200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 671000
         }
       },
       "review_hint": "Very Positive<br>86% of the 255 user reviews for this game are positive.",
@@ -178,7 +203,7 @@
       "search_text": "10 million pixels 10 million pixels shoot bouncing balls through millions of pixels in search of the one golden pixel. adventure casual indie simulation strategy single-player steam achievements custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english japanese schinese very positive<br>86% of the 255 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 251570,
@@ -770,6 +795,31 @@
           "currency": "USD",
           "original": 6999,
           "final": 4899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 49900,
+          "final": 34930
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 199000,
+          "final": 139300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 29800,
+          "final": 20860
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 979000,
+          "final": 685300
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 8980000,
+          "final": 6286000
         }
       },
       "review_hint": "Very Positive<br>90% of the 15,209 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -784,7 +834,7 @@
       "search_text": "ace combat 8: wings of theve ace combat 8: wings of theve soar through the skies and rise above every challenge to earn your place among the elite. engage in intense aerial combat to dominate the battlefield with powerful weapons. experience a breathtaking campaign filled with high-stakes missions, hard choices, and deep squad connections. action single-player multi-player pvp online pvp co-op online co-op cross-platform multiplayer steam achievements full controller support steam trading cards in-app purchases dualshock controller support dualsense controller support dualsense controller support steam cloud hdr available family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil russian schinese spanish-latin tchinese very positive<br>90% of the 15,209 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1385380,
@@ -1058,6 +1108,31 @@
           "currency": "USD",
           "original": 2199,
           "final": 1979
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 11999,
+          "final": 10799
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 37900,
+          "final": 34100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7649,
+          "final": 6884
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 298000,
+          "final": 268200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2464000,
+          "final": 2218000
         }
       },
       "review_hint": "Mostly Positive<br>76% of the 30 user reviews for this game are positive.",
@@ -1072,7 +1147,7 @@
       "search_text": "airsoft online airsoft online airsoft online offers a realistic virtual airsoft experience for veterans of the community and beginners alike. take part in team-based multiplayer battles, with customizable weapons and realistic physics. action simulation sports early access multi-player pvp online pvp steam achievements full controller support custom volume controls playable without timed input dualshock controller support dualsense controller support stereo sound family sharing english french german spanish-spain japanese korean portuguese---portugal russian schinese portuguese-brazil mostly positive<br>76% of the 30 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3224600,
@@ -3936,6 +4011,31 @@
           "currency": "USD",
           "original": 999,
           "final": 699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6600,
+          "final": 4620
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 13100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 2940
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 84000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 770000
         }
       },
       "review_hint": "Mixed<br>42% of the 1,048 user reviews for this game are positive.",
@@ -3950,7 +4050,7 @@
       "search_text": "astroneer: glitchwalkers astroneer: glitchwalkers travel to and explore a new challenging solar system to battle a threat to all astroneers. adventure indie simulation single-player multi-player co-op online co-op downloadable content steam achievements full controller support dualshock controller support steam cloud remote play on tablet remote play on tv family sharing english french italian german spanish-spain dutch japanese korean polish russian schinese portuguese-brazil turkish mixed<br>42% of the 1,048 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3884830,
@@ -4017,6 +4117,31 @@
           "currency": "USD",
           "original": 999,
           "final": 749
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6600,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 14100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 90000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 825000
         }
       },
       "review_hint": "Mostly Negative<br>39% of the 520 user reviews for this game are positive.",
@@ -4031,7 +4156,7 @@
       "search_text": "astroneer: megatech astroneer: megatech planetary adventures are getting bigger and more connected than ever. astroneer: megatech is astroneer on a grand new scale. adventure indie single-player multi-player co-op online co-op downloadable content steam achievements full controller support dualshock controller support steam cloud remote play on tablet remote play on tv family sharing english french italian german spanish-spain dutch japanese korean polish russian schinese portuguese-brazil turkish mostly negative<br>39% of the 520 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 602960,
@@ -7719,6 +7844,31 @@
           "currency": "USD",
           "original": 1099,
           "final": 659
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6000,
+          "final": 3600
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 20800,
+          "final": 12400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3900,
+          "final": 2340
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 155000,
+          "final": 93000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1250000,
+          "final": 750000
         }
       },
       "review_hint": "Very Positive<br>92% of the 57 user reviews for this game are positive.",
@@ -7733,7 +7883,7 @@
       "search_text": "datacenter tycoon datacenter tycoon build your own data center, from a single garage rack to a hall full of cutting-edge hardware. wire power, cooling and network by hand, keep machines running, develop products, mine crypto, launch your own ai platform or rent out computing power. solo or in online co-op with up to three friends. casual indie simulation strategy single-player multi-player co-op online co-op steam achievements adjustable text size camera comfort custom volume controls playable without timed input save anytime stereo sound subtitle options steam cloud family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil russian schinese spanish-latin tchinese turkish very positive<br>92% of the 57 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 2201320,
@@ -9824,6 +9974,31 @@
           "currency": "USD",
           "original": 3499,
           "final": 2449
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 27900,
+          "final": 19530
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 105000,
+          "final": 73500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 20800,
+          "final": 14560
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 396000,
+          "final": 277200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4480000,
+          "final": 3136000
         }
       },
       "review_hint": "Mixed<br>60% of the 368 user reviews for this game are positive.",
@@ -9838,7 +10013,7 @@
       "search_text": "dragon ball: sparking! zero - super limit-breaking neo dragon ball: sparking! zero - super limit-breaking neo super limit-breaking neo has come to dragon ball: sparking! zero! adding new playable characters, new customization, new stages, and solo mode! experience the super limit-breaking battle! action single-player multi-player pvp online pvp shared/split screen pvp shared/split screen downloadable content steam achievements full controller support camera comfort custom volume controls gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound steam cloud remote play together hdr available family sharing english french italian german spanish-spain arabic indonesian spanish-latin portuguese-brazil polish russian schinese tchinese japanese korean thai mixed<br>60% of the 368 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3168560,
@@ -9897,6 +10072,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1199
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7900,
+          "final": 6320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 27800,
+          "final": 22200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5400,
+          "final": 4320
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 210000,
+          "final": 168000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1700000,
+          "final": 1360000
         }
       },
       "review_hint": "",
@@ -9911,7 +10111,7 @@
       "search_text": "dragon's brew dragon's brew run the board game cafe of your dreams! craft food and drink, deliver orders to the townsfolk, collect board games, and customise your space, your way! casual indie rpg simulation early access single-player custom volume controls playable without timed input steam cloud family sharing english german spanish-spain schinese tchinese korean japanese italian",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 2054970,
@@ -12920,6 +13120,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7900,
+          "final": 7110
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 25900,
+          "final": 23300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5500,
+          "final": 4950
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 199900,
+          "final": 179900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1600000,
+          "final": 1440000
         }
       },
       "review_hint": "Positive<br>81% of the 11 user reviews for this game are positive.",
@@ -12934,7 +13159,7 @@
       "search_text": "geareo geareo real gears that don't slip in a mechanical invention sandbox. build freely with resizable parts and shapes, overcome physics challenges, and follow kit instructions. unleash your engineering creativity with precision machines and intricate clockwork contraptions. simulation early access single-player steam workshop custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime includes level editor family sharing english french italian german spanish-spain japanese korean polish portuguese-brazil portuguese---portugal russian schinese spanish-latin tchinese turkish vietnamese positive<br>81% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 431240,
@@ -14597,6 +14822,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 974
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 9500,
+          "final": 6175
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 26800,
+          "final": 17400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5800,
+          "final": 3770
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 110500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1650000,
+          "final": 1072000
         }
       },
       "review_hint": "Very Positive<br>82% of the 371 user reviews for this game are positive.",
@@ -14611,7 +14861,7 @@
       "search_text": "hold the mine hold the mine explore and defend your mine against waves of monsters in this innovative roguelike survival game! collect and manage your resources, discover buildings with unique effects and unleash mighty heroes to hold monsters out of the mine until the sun rises. strategy single-player steam achievements steam leaderboards family sharing english french german spanish-spain japanese korean russian schinese tchinese portuguese-brazil very positive<br>82% of the 371 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 367520,
@@ -14890,6 +15140,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1349
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 9500,
+          "final": 8550
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 26800,
+          "final": 24100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5800,
+          "final": 5220
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 153000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1650000,
+          "final": 1485000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>95% of the 815 user reviews for this game are positive.",
@@ -14904,7 +15179,7 @@
       "search_text": "hoop land hoop land experience the ultimate hoops sim in hoop land, a retro-inspired basketball manager with modernized gameplay and fully customizable leagues. build your legacy, lead a dynasty, or simulate endless seasons from college tournaments to championship trophies! simulation sports single-player multi-player pvp shared/split screen pvp co-op shared/split screen co-op shared/split screen steam workshop custom volume controls adjustable difficulty dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime partial controller support steam cloud remote play together family sharing english overwhelmingly positive<br>95% of the 815 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 613100,
@@ -15918,6 +16193,31 @@
           "currency": "USD",
           "original": 1299,
           "final": 974
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7600,
+          "final": 5700
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 24900,
+          "final": 18600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 90000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1190000,
+          "final": 892000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>97% of the 934 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -15932,7 +16232,7 @@
       "search_text": "invokyr invokyr a co-op survival horror game about a cursed board game. play in a group of 6 players. roll the dice, survive the horrors that are summoned, and beat the gamemaster to win your freedom. action adventure indie simulation early access single-player multi-player co-op online co-op full controller support adjustable text size custom volume controls gamepad recommended playable without timed input stereo sound subtitle options family sharing english french spanish-spain korean polish portuguese-brazil russian schinese italian german japanese ukrainian tchinese overwhelmingly positive<br>97% of the 934 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 4314170,
@@ -18610,6 +18910,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8900,
+          "final": 2670
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 31800,
+          "final": 9500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3200,
+          "final": 960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 205000,
+          "final": 61500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2050000,
+          "final": 615000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 2,756 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -18624,7 +18949,7 @@
       "search_text": "mark of the ninja: remastered mark of the ninja: remastered in mark of the ninja, you'll know what it is to truly be a ninja. you must be silent, agile and clever to outwit your opponents in a world of gorgeous scenery and flowing animation. action indie single-player steam achievements full controller support steam cloud commentary available family sharing english french italian german spanish-spain japanese korean polish schinese overwhelmingly positive<br>96% of the 2,756 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1129580,
@@ -19021,6 +19346,31 @@
           "currency": "USD",
           "original": 799,
           "final": 679
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3740
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 13400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2380
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 97700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 761000
         }
       },
       "review_hint": "Very Positive<br>86% of the 82 user reviews for this game are positive.",
@@ -19035,7 +19385,7 @@
       "search_text": "meltdown crew meltdown crew run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong. action simulation strategy single-player multi-player co-op online co-op steam achievements camera comfort custom volume controls adjustable difficulty playable without timed input stereo sound surround sound steam cloud family sharing english french italian german spanish-spain czech polish portuguese-brazil russian turkish danish very positive<br>86% of the 82 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 686060,
@@ -20900,6 +21250,31 @@
           "currency": "USD",
           "original": 999,
           "final": 299
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6600,
+          "final": 1980
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 5600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 1260
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 36000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 330000
         }
       },
       "review_hint": "Very Positive<br>93% of the 7,754 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -20914,7 +21289,7 @@
       "search_text": "nekopara vol. 1 nekopara vol. 1 what's nekopara? why, it's a cat paradise! kashou minaduki, the son of a long line of japanese confection makers moved out to open his own shop &quot;la soleil&quot; as a patisserie. casual indie single-player steam achievements steam trading cards steam cloud remote play on phone remote play on tablet family sharing english japanese tchinese very positive<br>93% of the 7,754 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1488490,
@@ -21848,6 +22223,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 11900,
+          "final": 9520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 49000,
+          "final": 39200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8800,
+          "final": 7040
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 297000,
+          "final": 237600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1980000,
+          "final": 1584000
         }
       },
       "review_hint": "Very Positive<br>82% of the 969 user reviews for this game are positive.",
@@ -21862,7 +22262,7 @@
       "search_text": "one piece: grand gourmet one piece: grand gourmet hop aboard a delectable management sim in the world of one piece! work alongside the straw hat crew to build the greatest floating restaurant of the seas. collect ingredients, dream up dishes, and decorate to have familiar faces lining up for more! casual simulation single-player steam achievements full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam input api support steam cloud family sharing english french italian german spanish-spain spanish-latin thai portuguese-brazil schinese tchinese japanese korean very positive<br>82% of the 969 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1089090,
@@ -23806,6 +24206,31 @@
           "currency": "USD",
           "original": 999,
           "final": 699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 3850
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 13800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 2450
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 98000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 770000
         }
       },
       "review_hint": "Very Positive<br>95% of the 64 user reviews for this game are positive.",
@@ -23820,7 +24245,7 @@
       "search_text": "quickdrive quickdrive high-speed racing through traffic, against the clock or with up to 12 players. find the best line and avoid collisions that end your run. restart instantly and go again. casual indie racing single-player multi-player pvp online pvp full controller support adjustable text size camera comfort custom volume controls playable without timed input stereo sound family sharing english french italian german spanish-spain arabic portuguese-brazil bulgarian tchinese schinese danish finnish greek indonesian japanese korean dutch norwegian polish portuguese---portugal romanian russian swedish spanish-latin thai czech turkish ukrainian hungarian vietnamese very positive<br>95% of the 64 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3241660,
@@ -27736,6 +28161,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 17800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 126000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 990000
         }
       },
       "review_hint": "Positive<br>91% of the 46 user reviews for this game are positive.",
@@ -27750,7 +28200,7 @@
       "search_text": "send more men send more men a sandbox of battles up to 1,000 men where every soldier thinks for himself. pick any army from any era, from roman legions to orcs to sci-fi squads, set them on any field, then watch the lines hold and break, or take control of one man and fight it yourself. action indie simulation strategy early access single-player multi-player pvp online pvp co-op online co-op steam achievements adjustable text size custom volume controls adjustable difficulty playable without timed input stereo sound partial controller support steam cloud family sharing english positive<br>91% of the 46 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 2162800,
@@ -28574,6 +29024,31 @@
           "currency": "USD",
           "original": 799,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3300
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 11800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2100
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 86200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 671000
         }
       },
       "review_hint": "Positive<br>95% of the 24 user reviews for this game are positive.",
@@ -28588,7 +29063,7 @@
       "search_text": "snowballz snowballz snowball fights with your friends — online, loud and completely ridiculous. pack, throw, dodge, and smack your buddies off rooftops across snowy city streets. deathmatch, team deathmatch and hold the fort. no friends online? warm up against bots. action casual indie single-player multi-player pvp online pvp steam achievements #category_playable_at_your_own_pace playable without timed input save anytime stereo sound surround sound partial controller support steam cloud family sharing english french italian german spanish-spain arabic bulgarian hungarian vietnamese greek danish indonesian spanish-latin tchinese schinese korean dutch norwegian polish portuguese-brazil portuguese---portugal romanian russian thai turkish ukrainian finnish czech swedish japanese positive<br>95% of the 24 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1805110,
@@ -30733,6 +31208,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 2399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 23900,
+          "final": 19120
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 99000,
+          "final": 79200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 13800,
+          "final": 11040
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 396000,
+          "final": 316800
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3980000,
+          "final": 3184000
         }
       },
       "review_hint": "Very Positive<br>85% of the 361 user reviews for this game are positive.",
@@ -30747,7 +31247,7 @@
       "search_text": "tales of eternia remastered tales of eternia remastered tales of eternia returns as a remastered edition! as the threat of world destruction looms, an epic journey begins to determine the fate of two worlds: inferia and celestia. action rpg single-player steam achievements full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud family sharing english french italian german spanish-spain russian schinese tchinese japanese korean very positive<br>85% of the 361 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 738540,
@@ -31246,6 +31746,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2700,
+          "final": 2160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10800,
+          "final": 8600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70500,
+          "final": 56400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Mixed<br>47% of the 23 user reviews for this game are positive.",
@@ -31260,7 +31785,7 @@
       "search_text": "that damn grass that damn grass a co-op lawn game where you start with a nail cutter. play as a budget robot, cut an enormous lawn, collect the clippings and earn better tools while searching for a lost wedding ring. work alone or with up to three friends. yes, scissors are an upgrade. casual indie simulation strategy single-player multi-player co-op online co-op steam achievements full controller support custom volume controls #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support save anytime stereo sound subtitle options surround sound steam cloud steam leaderboards family sharing english german arabic russian french japanese korean polish portuguese-brazil schinese spanish-latin thai turkish ukrainian mixed<br>47% of the 23 user reviews for this game are positive.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3751260,
@@ -34032,6 +34557,31 @@
           "currency": "USD",
           "original": 3999,
           "final": 2999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 25800,
+          "final": 19350
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 85000,
+          "final": 63700
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 16800,
+          "final": 12600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 498000,
+          "final": 373500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4480000,
+          "final": 3360000
         }
       },
       "review_hint": "Very Positive<br>83% of the 1,649 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -34046,7 +34596,7 @@
       "search_text": "valor mortis valor mortis valor mortis is a first-person action soulslike from the creators of ghostrunner. rise from death as a former soldier of napoleon’s army. wield supernatural powers, battle horrifying monsters, and unravel a conspiracy that threatens all of humanity. action adventure rpg single-player steam achievements full controller support custom volume controls playable without timed input dualshock controller support dualsense controller support stereo sound subtitle options surround sound steam cloud hdr available family sharing english french italian german spanish-spain japanese polish portuguese-brazil schinese tchinese russian ukrainian korean turkish very positive<br>83% of the 1,649 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 1382070,
@@ -34316,6 +34866,31 @@
           "currency": "USD",
           "original": 3999,
           "final": 3199
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 24900,
+          "final": 19920
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 83500,
+          "final": 66800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 14900,
+          "final": 11920
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 498000,
+          "final": 398400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 4727000,
+          "final": 3782000
         }
       },
       "review_hint": "Mostly Positive<br>77% of the 128,022 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -34330,7 +34905,7 @@
       "search_text": "wardogs wardogs wardogs is a tactical all out warfare fps where one hundred players split across three teams fight over the control zone. set in the derelict industrial mountains of eastern europe on a destructible battlefield where teamwork pays and cash is king. action indie massively multiplayer simulation early access multi-player pvp online pvp steam achievements steam trading cards camera comfort custom volume controls stereo sound surround sound english french italian german spanish-spain japanese korean portuguese-brazil russian schinese tchinese polish turkish ukrainian mostly positive<br>77% of the 128,022 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-11T09:00:20+00:00",
       "last_seen": "2026-12-11T09:00:20+00:00",
-      "updated_at": "2026-12-11T09:00:20+00:00"
+      "updated_at": "2026-12-11T18:55:41+00:00"
     },
     {
       "app_id": 3556750,
