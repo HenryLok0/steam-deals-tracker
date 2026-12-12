@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:28:03+00:00",
+  "updated_at": "2026-12-12T07:19:53+00:00",
   "total_count": 5505,
   "active_count": 352,
   "games": [
@@ -6105,6 +6105,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 17800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 126000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 990000
         }
       },
       "review_hint": "Positive<br>93% of the 15 user reviews for this game are positive.",
@@ -6119,7 +6144,7 @@
       "search_text": "carpet daddy carpet daddy take on carpet cleaning contracts across nine locations in this first-person simulator. shift furniture, treat stains and pull a clean stripe through the grime. choose relaxed for a simpler clean or use the full kit in realism. casual indie simulation single-player steam achievements adjustable text size camera comfort custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input save anytime stereo sound partial controller support steam cloud family sharing english positive<br>93% of the 15 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 5520870,
@@ -6194,6 +6219,31 @@
           "currency": "USD",
           "original": 899,
           "final": 674
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 3600
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 14800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3300,
+          "final": 2475
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 125000,
+          "final": 93700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 975000,
+          "final": 731000
         }
       },
       "review_hint": "Positive<br>95% of the 21 user reviews for this game are positive.",
@@ -6208,7 +6258,7 @@
       "search_text": "carrot planet carrot planet cozy co-op incremental automation game for 1-16 players. harvest an entire planet of carrots to feed the bunny mothership. pick carrots, drive vehicles, automate everything, and befriend the locals. build a massive carrot empire together! indie single-player multi-player co-op online co-op steam achievements full controller support camera comfort custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime stereo sound family sharing english french italian german spanish-spain danish japanese korean polish portuguese-brazil portuguese---portugal russian schinese spanish-latin tchinese turkish finnish norwegian swedish arabic ukrainian positive<br>95% of the 21 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 333640,
@@ -7600,6 +7650,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2640
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10200,
+          "final": 8100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 1760
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 58000,
+          "final": 46400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>97% of the 990 user reviews for this game are positive.",
@@ -7614,7 +7689,7 @@
       "search_text": "dawnsbury days dawnsbury days lead a group of childhood friends through their first adventures in a turn-based tactical rpg played under the rules of pf2e, the second edition of a powerful ogl ruleset. customize their builds, acquire loot, and level up, and ultimately defeat the sinister enemies who threaten your hometown! indie rpg strategy single-player steam achievements steam trading cards steam workshop custom volume controls adjustable difficulty playable without timed input save anytime steam cloud includes level editor remote play together family sharing english overwhelmingly positive<br>97% of the 990 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 3404260,
@@ -8317,6 +8392,31 @@
           "currency": "USD",
           "original": 599,
           "final": 539
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2999,
+          "final": 2699
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 11900,
+          "final": 10700
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1710
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 59900,
+          "final": 53900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 650000,
+          "final": 585000
         }
       },
       "review_hint": "Very Positive<br>92% of the 56 user reviews for this game are positive.",
@@ -8331,7 +8431,7 @@
       "search_text": "decube decube a nostalgic incremental game where you mine whole planets down to their core. dig, upgrade and hire workers to uncover the secrets that lie beneath... indie simulation single-player steam achievements full controller support camera comfort custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input dualsense controller support dualsense controller support save anytime steam cloud steam leaderboards remote play on tv family sharing english french german spanish-spain dutch indonesian japanese korean polish portuguese-brazil portuguese---portugal russian schinese spanish-latin turkish thai tchinese ukrainian very positive<br>92% of the 56 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 548430,
@@ -10223,6 +10323,31 @@
           "currency": "USD",
           "original": 699,
           "final": 629
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3800,
+          "final": 3420
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 14800,
+          "final": 13300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 2250
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98500,
+          "final": 88600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 780000,
+          "final": 702000
         }
       },
       "review_hint": "Mixed<br>59% of the 54 user reviews for this game are positive.",
@@ -10237,7 +10362,7 @@
       "search_text": "drink the ocean drink the ocean the world ocean is 1,335,000,000 km³ of water. you have a straw. get started. a first-person incremental game: sip, run to the toilet, hire helpers, upgrade your drinkware and watch the ocean actually go down. yes, there is a bottom. casual indie simulation single-player steam achievements custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud stats steam leaderboards family sharing steam timeline english russian french german spanish-spain schinese korean polish portuguese-brazil turkish japanese mixed<br>59% of the 54 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 2870790,
@@ -10747,6 +10872,31 @@
           "currency": "USD",
           "original": 999,
           "final": 0
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4730,
+          "final": 1419
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15000,
+          "final": 4500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3600,
+          "final": 1080
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98000,
+          "final": 29400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1150000,
+          "final": 345000
         }
       },
       "review_hint": "Mixed<br>41% of the 850 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -10761,7 +10911,7 @@
       "search_text": "dying light - hellraid dying light - hellraid the final hellraid update is coming, bringing a number of tweaks and improvements to your dungeon experience! action rpg single-player multi-player co-op online co-op downloadable content steam achievements full controller support steam trading cards steam workshop steam cloud valve anti-cheat enabled includes level editor remote play on tv family sharing english french italian german spanish-spain dutch polish portuguese-brazil russian korean schinese spanish-latin japanese thai tchinese turkish czech mixed<br>41% of the 850 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 534380,
@@ -11056,6 +11206,31 @@
           "currency": "USD",
           "original": 999,
           "final": 0
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7800,
+          "final": 6240
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 28000,
+          "final": 22400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4000,
+          "final": 3200
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 131000,
+          "final": 104800
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1090000,
+          "final": 872000
         }
       },
       "review_hint": "Mixed<br>58% of the 17 user reviews for this game are positive.",
@@ -11070,7 +11245,7 @@
       "search_text": "dying light: the beast - action hero essentials dying light: the beast - action hero essentials assume the role of a hollywood a-lister with the powerful predator rifle; a small stash of pipe bombs and molotov cocktails; an iconic 'hardboiled' costume to look the part; temporary xp booster, and an afterkill 47 weapon charm. action adventure rpg single-player multi-player co-op online co-op downloadable content steam achievements full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud remote play on tv family sharing english french italian german spanish-spain arabic tchinese schinese czech spanish-latin japanese korean polish portuguese---portugal portuguese-brazil russian turkish mixed<br>58% of the 17 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 4080220,
@@ -12146,6 +12321,31 @@
           "currency": "USD",
           "original": 599,
           "final": 539
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3600,
+          "final": 3240
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 13600,
+          "final": 12200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2600,
+          "final": 2340
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70000,
+          "final": 63000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 655000,
+          "final": 589000
         }
       },
       "review_hint": "",
@@ -12160,7 +12360,7 @@
       "search_text": "escape simulator: museum dlc escape simulator: museum dlc what happens when an entire museum becomes an escape room? explore four handcrafted rooms themed around prehistory, civilizations, biology, and space. solve puzzles, interact with exhibits, and uncover hidden secrets. play solo or with up to 8 players in online co-op. adventure casual indie simulation single-player multi-player pvp online pvp co-op online co-op cross-platform multiplayer downloadable content steam achievements full controller support tracked controller support steam trading cards steam workshop camera comfort color alternatives custom volume controls #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime steam input api support stereo sound steam cloud stats includes level editor family sharing english japanese korean schinese tchinese french german spanish-spain portuguese---portugal portuguese-brazil spanish-latin turkish italian",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 1943950,
@@ -13066,6 +13266,31 @@
           "currency": "USD",
           "original": 2099,
           "final": 1784
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 11340,
+          "final": 9639
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 36000,
+          "final": 30600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7750,
+          "final": 6587
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 294000,
+          "final": 249900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2352000,
+          "final": 1999000
         }
       },
       "review_hint": "Positive<br>97% of the 40 user reviews for this game are positive.",
@@ -13080,7 +13305,7 @@
       "search_text": "flightline: airline sim flightline: airline sim flightline is an airline management sim about building an airline that actually makes sense. set routes, choose aircraft, price seats, and shape a network where passengers route themselves through real markets. expansion succeeds only when the entire operation holds together. indie simulation strategy early access single-player steam achievements steam workshop adjustable text size camera comfort custom volume controls adjustable difficulty #category_playable_at_your_own_pace playable without timed input save anytime steam cloud stats family sharing english schinese positive<br>97% of the 40 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 505460,
@@ -14872,6 +15097,31 @@
           "currency": "USD",
           "original": 299,
           "final": 239
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 1700,
+          "final": 1360
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 6900,
+          "final": 5500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1300,
+          "final": 1040
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 42000,
+          "final": 33600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 335000,
+          "final": 268000
         }
       },
       "review_hint": "Very Positive<br>83% of the 81 user reviews for this game are positive.",
@@ -14886,7 +15136,7 @@
       "search_text": "hitler backrooms hitler backrooms hitler backrooms is a co-op game for 1-6 players, where you must make your way through the backrooms while avoiding the hitler entity. explore the backrooms alone, or with friends! progress through the levels and try to survive. will you find the way out? or will another hidden world await? action adventure casual indie simulation early access single-player multi-player co-op online co-op lan co-op steam achievements full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud steam leaderboards hdr available family sharing english french italian german spanish-spain czech danish dutch hungarian japanese korean polish portuguese-brazil russian schinese thai tchinese turkish ukrainian portuguese---portugal spanish-latin bulgarian indonesian malay romanian afrikaans croatian estonian latvian lithuanian serbian slovak slovenian very positive<br>83% of the 81 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 1659040,
@@ -19873,6 +20123,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 17800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4000,
+          "final": 3600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 135000,
+          "final": 121500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 990000
         }
       },
       "review_hint": "Positive<br>100% of the 26 user reviews for this game are positive.",
@@ -19887,7 +20162,7 @@
       "search_text": "mmos: mmo simulator mmos: mmo simulator build, run and play your own fantasy mmo in a single-player management sim. design the world, classes, loot and raids, then watch simulated adventurers play, form guilds and chase rare drops. keep them subscribed, log in as a character yourself, and share your mmo on the steam workshop. casual indie simulation single-player steam achievements steam workshop camera comfort color alternatives custom volume controls adjustable difficulty mouse only option #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english german russian schinese french italian spanish-spain czech danish dutch finnish greek hungarian indonesian japanese korean norwegian polish portuguese-brazil romanian spanish-latin swedish turkish ukrainian positive<br>100% of the 26 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 1446780,
@@ -24896,6 +25171,31 @@
           "currency": "USD",
           "original": 1799,
           "final": 719
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 11300,
+          "final": 4520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 29800,
+          "final": 11900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 6800,
+          "final": 2720
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 200000,
+          "final": 80000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1950000,
+          "final": 780000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>97% of the 46,854 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -24910,7 +25210,7 @@
       "search_text": "ravenfield ravenfield fight upon the ravenfield together with your eagle allies! take down those pesky ravens using helicopters, tanks, guns, and active ragdoll physics! action indie early access single-player steam workshop partial controller support includes level editor family sharing english overwhelmingly positive<br>97% of the 46,854 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 2071280,
@@ -30533,6 +30833,31 @@
           "currency": "USD",
           "original": 799,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3300
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 11800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2100
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 86200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 671000
         }
       },
       "review_hint": "Positive<br>92% of the 13 user reviews for this game are positive.",
@@ -30547,7 +30872,7 @@
       "search_text": "street league football street league football physics street football. run routes, fight for catches, run up walls and lay people out. play 1 on 1 up to 5 on 5 against the cpu, or online with up to 10 players on pc and phones. indie sports early access single-player multi-player pvp online pvp shared/split screen pvp co-op online co-op shared/split screen cross-platform multiplayer steam achievements full controller support gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud remote play together family sharing english positive<br>92% of the 13 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 5589670,
@@ -30631,6 +30956,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2700,
+          "final": 2160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10800,
+          "final": 8600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70500,
+          "final": 56400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Mostly Positive<br>76% of the 26 user reviews for this game are positive.",
@@ -30645,7 +30995,7 @@
       "search_text": "stuck on me stuck on me everyone at the table can see the card stuck on your forehead. everyone but you. ask yes or no questions out loud, knock down the cards it can't be and guess first. a cozy, noisy party game for 2 to 8 friends with felt puppets and built in voice chat. casual indie multi-player pvp online pvp steam achievements steam workshop adjustable text size camera comfort custom volume controls mouse only option playable without timed input steam cloud family sharing english turkish french italian german spanish-spain arabic schinese portuguese-brazil bulgarian danish indonesian dutch finnish tchinese japanese korean spanish-latin polish hungarian norwegian portuguese---portugal romanian russian thai ukrainian vietnamese greek czech swedish mostly positive<br>76% of the 26 user reviews for this game are positive.",
       "first_seen": "2026-12-12T05:28:03+00:00",
       "last_seen": "2026-12-12T05:28:03+00:00",
-      "updated_at": "2026-12-12T05:28:03+00:00"
+      "updated_at": "2026-12-12T07:19:53+00:00"
     },
     {
       "app_id": 1432860,
