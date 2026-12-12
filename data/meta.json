@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T18:55:41+00:00",
-  "active_count": 350,
-  "total_count": 5491,
-  "free_active": 2,
-  "sale_active": 348,
-  "new_today_count": 23,
-  "new_free_today": 0,
-  "backfill_pending": 4520,
-  "price_backfill_pending": 0,
-  "expiration_coverage": 0.237,
-  "expiration_backfill_pending": 267
+  "updated_at": "2026-12-12T05:28:03+00:00",
+  "active_count": 352,
+  "total_count": 5505,
+  "free_active": 3,
+  "sale_active": 349,
+  "new_today_count": 34,
+  "new_free_today": 2,
+  "backfill_pending": 4534,
+  "price_backfill_pending": 14,
+  "expiration_coverage": 0.239,
+  "expiration_backfill_pending": 268
 }
