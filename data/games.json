@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:24:40+00:00",
+  "updated_at": "2026-12-13T16:55:08+00:00",
   "total_count": 5514,
   "active_count": 349,
   "games": [
@@ -6270,6 +6270,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 499
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 12500,
+          "final": 3125
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 32800,
+          "final": 8200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7600,
+          "final": 1900
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 230000,
+          "final": 57500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2150000,
+          "final": 537000
         }
       },
       "review_hint": "Mostly Positive<br>72% of the 40 user reviews for this game are positive.",
@@ -6284,7 +6309,7 @@
       "search_text": "call to arms: panzer elite - deluxe edition call to arms: panzer elite - deluxe edition step into the battlefields of 1944 with a new set of missions and iconic german camouflage. the deluxe edition expands your experience with three missions and three exclusive tank skins. action simulation single-player multi-player pvp online pvp co-op online co-op downloadable content family sharing english mostly positive<br>72% of the 40 user reviews for this game are positive.",
       "first_seen": "2026-12-13T12:24:40+00:00",
       "last_seen": "2026-12-13T12:24:40+00:00",
-      "updated_at": "2026-12-13T12:24:40+00:00"
+      "updated_at": "2026-12-13T16:55:08+00:00"
     },
     {
       "app_id": 5076320,
@@ -9933,6 +9958,31 @@
           "currency": "USD",
           "original": 499,
           "final": 124
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3000,
+          "final": 750
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 11700,
+          "final": 2900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 625
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 80000,
+          "final": 20000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 595000,
+          "final": 149000
         }
       },
       "review_hint": "Mostly Positive<br>75% of the 342 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -9947,7 +9997,7 @@
       "search_text": "draw & guess draw & guess an online party game of drawing and guessing for up to 16 players with a variety of modes. bring out the best (or worst) of your drawing and guessing skills! casual indie single-player multi-player pvp online pvp co-op online co-op steam achievements steam trading cards steam workshop custom volume controls mouse only option playable without timed input touch only option includes level editor family sharing english german french schinese japanese spanish-spain korean russian italian tchinese portuguese-brazil polish mostly positive<br>75% of the 342 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-13T12:24:40+00:00",
       "last_seen": "2026-12-13T12:24:40+00:00",
-      "updated_at": "2026-12-13T12:24:40+00:00"
+      "updated_at": "2026-12-13T16:55:08+00:00"
     },
     {
       "app_id": 1562430,
@@ -13248,6 +13298,31 @@
           "currency": "USD",
           "original": 899,
           "final": 602
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 3216
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 12500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2900,
+          "final": 1943
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 125000,
+          "final": 83700
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1000000,
+          "final": 670000
         }
       },
       "review_hint": "Very Positive<br>87% of the 87 user reviews for this game are positive.",
@@ -13262,7 +13337,7 @@
       "search_text": "gearsmith gearsmith gearsmith is a 99% ai made roguelite with 1 to 4 player co-op. fight from the cellars to the desert with 50+ weapons, each with its own way to fight. take the gear you find to the forge, socket runes into it and upgrade it into an artifact. action adventure indie rpg strategy single-player multi-player co-op online co-op lan co-op steam achievements partial controller support steam cloud family sharing english schinese french german spanish-spain japanese korean portuguese-brazil russian tchinese very positive<br>87% of the 87 user reviews for this game are positive.",
       "first_seen": "2026-12-13T12:24:40+00:00",
       "last_seen": "2026-12-13T12:24:40+00:00",
-      "updated_at": "2026-12-13T12:24:40+00:00"
+      "updated_at": "2026-12-13T16:55:08+00:00"
     },
     {
       "app_id": 431240,
@@ -23743,6 +23818,31 @@
           "currency": "USD",
           "original": 899,
           "final": 179
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5800,
+          "final": 1160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 17200,
+          "final": 3400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3600,
+          "final": 720
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 100000,
+          "final": 20000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 990000,
+          "final": 198000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 1,976 user reviews for this game are positive.",
@@ -23757,7 +23857,7 @@
       "search_text": "proverbs proverbs proverbs is a picross/minesweeper hybrid featuring a single enormous puzzle, inspired by bruegel the elder's 1559 painting &quot;netherlandish proverbs&quot; casual single-player steam achievements camera comfort custom volume controls mouse only option playable without timed input save anytime partial controller support steam cloud family sharing english french italian german spanish-spain dutch japanese schinese tchinese korean polish portuguese-brazil turkish russian overwhelmingly positive<br>96% of the 1,976 user reviews for this game are positive.",
       "first_seen": "2026-12-13T12:24:40+00:00",
       "last_seen": "2026-12-13T12:24:40+00:00",
-      "updated_at": "2026-12-13T12:24:40+00:00"
+      "updated_at": "2026-12-13T16:55:08+00:00"
     },
     {
       "app_id": 5575420,
@@ -27872,6 +27972,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 200
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 12500,
+          "final": 1250
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 32800,
+          "final": 3300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7600,
+          "final": 760
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 230000,
+          "final": 23000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2150000,
+          "final": 215000
         }
       },
       "review_hint": "Very Positive<br>84% of the 4,953 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -27886,7 +28011,7 @@
       "search_text": "secret neighbor: hello neighbor multiplayer secret neighbor: hello neighbor multiplayer hello neighbor multiplayer. secret neighbor is a multiplayer social horror game where a group of intruders try to rescue their friend from the neighbor's creepy basement. only problem is one of the intruders is the neighbor in disguise. action adventure indie multi-player pvp online pvp co-op online co-op steam achievements steam trading cards steam workshop in-app purchases remote play on phone remote play on tablet family sharing english french german spanish-spain japanese korean portuguese-brazil russian schinese spanish-latin thai italian turkish vietnamese polish portuguese---portugal ukrainian very positive<br>84% of the 4,953 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-13T12:24:40+00:00",
       "last_seen": "2026-12-13T12:24:40+00:00",
-      "updated_at": "2026-12-13T12:24:40+00:00"
+      "updated_at": "2026-12-13T16:55:08+00:00"
     },
     {
       "app_id": 5571410,
