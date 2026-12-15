@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:45:58+00:00",
+  "updated_at": "2026-12-15T11:46:11+00:00",
   "total_count": 5528,
   "active_count": 349,
   "games": [
@@ -611,6 +611,31 @@
           "currency": "USD",
           "original": 599,
           "final": 539
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2970
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 12800,
+          "final": 11500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 1980
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 84500,
+          "final": 76000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 670000,
+          "final": 603000
         }
       },
       "review_hint": "Positive<br>100% of the 17 user reviews for this game are positive.",
@@ -625,7 +650,7 @@
       "search_text": "a place for hue a place for hue a relaxing single-player sorting game where you restore 30 hand-crafted color gradients by finding the perfect spot for each piece! pick up, sort and place over 6,000 mosaic pieces of all shapes and colors, earn money, unlock helpful upgrades, and watch your messy gallery slowly come to life! casual simulation single-player steam achievements full controller support camera comfort color alternatives #category_contrast_controls custom volume controls #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support save anytime steam cloud family sharing english french italian german spanish-spain schinese tchinese korean greek japanese russian turkish spanish-latin polish portuguese-brazil portuguese---portugal thai arabic bulgarian danish finnish indonesian norwegian romanian swedish ukrainian vietnamese hungarian dutch czech positive<br>100% of the 17 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 427410,
@@ -4030,6 +4055,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 2249
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 18700,
+          "final": 14025
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 48800,
+          "final": 36600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 10800,
+          "final": 8100
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 340000,
+          "final": 255000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3200000,
+          "final": 2400000
         }
       },
       "review_hint": "Very Positive<br>93% of the 12,598 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -4044,7 +4094,7 @@
       "search_text": "automation - the car company tycoon game automation - the car company tycoon game make your dream cars a reality with automation’s unparalleled car and engine design tools. gain a competitive edge through smart engineering and business decisions to help you build an automotive empire. will you become an industry leader, or just a footnote in automotive history? indie racing simulation strategy early access single-player multi-player pvp online pvp steam workshop steam cloud family sharing english french german spanish-spain polish italian japanese portuguese-brazil portuguese---portugal russian schinese turkish indonesian very positive<br>93% of the 12,598 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 602960,
@@ -8468,6 +8518,31 @@
           "currency": "USD",
           "original": 1299,
           "final": 909
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7600,
+          "final": 5320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 25600,
+          "final": 17900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4800,
+          "final": 3360
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 150000,
+          "final": 105000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1450000,
+          "final": 1015000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 2,328 user reviews for this game are positive.",
@@ -8482,7 +8557,7 @@
       "search_text": "demon lord: just a block demon lord: just a block who dares reduce you, a mighty demon lord, to just a block? uncover your secret nemesis and take your revenge in this action roguelite where the world only moves when you do. plan your moves step by step or dodge, parry, and collide with enemies for powerful attacks! action adventure casual indie rpg strategy single-player steam achievements steam workshop custom volume controls adjustable difficulty keyboard only option mouse only option playable without timed input dualsense controller support dualsense controller support save anytime partial controller support steam cloud steam leaderboards family sharing english schinese tchinese japanese korean french german spanish-spain russian portuguese-brazil portuguese---portugal spanish-latin overwhelmingly positive<br>96% of the 2,328 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 2524850,
@@ -10147,6 +10222,31 @@
           "currency": "USD",
           "original": 2499,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 13500,
+          "final": 10800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 42800,
+          "final": 34200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8700,
+          "final": 6960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 350000,
+          "final": 280000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2800000,
+          "final": 2240000
         }
       },
       "review_hint": "Mostly Positive<br>73% of the 105 user reviews for this game are positive.",
@@ -10161,7 +10261,7 @@
       "search_text": "dropnauts dropnauts land a squad, hold the pad, and watch a colony grow around it. you don't have to micromanage it or place a single building. defend it with troops that take cover, flank and drag their wounded out on their own. solo or 2-4 player co-op. strategy single-player multi-player co-op online co-op steam achievements camera comfort custom volume controls playable without timed input save anytime family sharing english french german spanish-spain portuguese-brazil russian schinese mostly positive<br>73% of the 105 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 2870790,
@@ -12821,6 +12921,31 @@
           "currency": "USD",
           "original": 649,
           "final": 389
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3529,
+          "final": 2117
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 13700,
+          "final": 8200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2322,
+          "final": 1393
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 91500,
+          "final": 54900
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 724000,
+          "final": 434000
         }
       },
       "review_hint": "Mostly Positive<br>76% of the 26 user reviews for this game are positive.",
@@ -12835,7 +12960,7 @@
       "search_text": "fire up the stadium fire up the stadium fire up the stadium is an incremental restoration game where you bring a massive stadium back to its former glory. restore faded seats, earn money, unlock powerful tools and upgrades, and build automated restoration machines. the more seats you restore, the faster and more powerful you become! casual indie simulation single-player steam achievements steam cloud family sharing english french italian german spanish-spain tchinese schinese korean dutch polish portuguese-brazil portuguese---portugal romanian russian turkish ukrainian swedish japanese mostly positive<br>76% of the 26 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 4745300,
@@ -19434,6 +19559,31 @@
           "currency": "USD",
           "original": 799,
           "final": 639
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 3840
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 15000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3100,
+          "final": 2480
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 125000,
+          "final": 100000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1000000,
+          "final": 800000
         }
       },
       "review_hint": "",
@@ -19448,7 +19598,7 @@
       "search_text": "million layer gift simulator million layer gift simulator a giant gift with 1,000,000 layers of wrapping paper. peel it strip by strip, sell the paper, and buy better tools, from nail clippers to a leaf blower. play alone or with up to 4 friends. what’s inside? there’s only one way to find out. casual indie simulation single-player multi-player co-op online co-op steam achievements adjustable text size camera comfort #category_contrast_controls custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud steam leaderboards family sharing english",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 4873130,
@@ -20273,6 +20423,31 @@
           "currency": "USD",
           "original": 1199,
           "final": 959
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6500,
+          "final": 5200
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 23800,
+          "final": 19000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 3360
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 136000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1350000,
+          "final": 1080000
         }
       },
       "review_hint": "Mixed<br>62% of the 16 user reviews for this game are positive.",
@@ -20287,7 +20462,7 @@
       "search_text": "mothership: the last stand mothership: the last stand the hollow have come for the reach. take command of cns keystone, the concord's only fleet station that can jump: aim its prime battery, build defences under fire and break flagship after flagship across a war of 24 systems. alone or with a friend in online co-op. action strategy single-player steam achievements family sharing english french german arabic japanese korean polish portuguese-brazil russian schinese spanish-latin mixed<br>62% of the 16 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 261550,
@@ -21174,6 +21349,31 @@
           "currency": "USD",
           "original": 999,
           "final": 299
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 6600,
+          "final": 1980
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 18800,
+          "final": 5600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 4200,
+          "final": 1260
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 120000,
+          "final": 36000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 330000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>96% of the 2,245 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -21188,7 +21388,7 @@
       "search_text": "nekopara vol. 3 nekopara vol. 3 patisserie &quot;la soleil&quot;, run by kashou minaduki, is flourishing thanks to the help of two catgirls: maple, full of pride and a little on the haughty side, and cinnamon, an impulsive daydreamer. casual indie single-player steam achievements steam trading cards steam cloud family sharing english japanese tchinese overwhelmingly positive<br>96% of the 2,245 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 1488490,
@@ -23440,6 +23640,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 299
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7600,
+          "final": 1520
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 26800,
+          "final": 5300
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5000,
+          "final": 1000
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 152000,
+          "final": 30400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1550000,
+          "final": 310000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>95% of the 4,534 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -23454,7 +23679,7 @@
       "search_text": "poly bridge 2 poly bridge 2 the acclaimed bridge-building indie-hit is back! more levels, more features, more physics fun! indie simulation single-player steam achievements steam cloud includes level editor family sharing english french italian german japanese portuguese-brazil russian schinese turkish korean spanish-spain overwhelmingly positive<br>95% of the 4,534 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 1850160,
@@ -27442,6 +27667,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1349
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7900,
+          "final": 7110
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 29800,
+          "final": 26800
+        },
+        "zh-Hans": {
+          "currency": "USD",
+          "original": 1499,
+          "final": 1349
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 210000,
+          "final": 189000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1700000,
+          "final": 1530000
         }
       },
       "review_hint": "Very Positive<br>90% of the 55 user reviews for this game are positive.",
@@ -27456,7 +27706,7 @@
       "search_text": "salt and soil: a frontier family sim salt and soil: a frontier family sim a turn-based colony sim set on the american frontier from 1607 to 1900, where you guide one family through generations as towns grow, trade routes shift, and historical upheavals reshape the world around you rpg simulation strategy early access single-player steam achievements mouse only option #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english french german spanish-spain schinese korean polish russian japanese portuguese-brazil very positive<br>90% of the 55 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 526870,
@@ -28818,6 +29068,31 @@
           "currency": "USD",
           "original": 799,
           "final": 559
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3080
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 11000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 1960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 80500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 626000
         }
       },
       "review_hint": "Positive<br>86% of the 22 user reviews for this game are positive.",
@@ -28832,7 +29107,7 @@
       "search_text": "slimetopia slimetopia click, build, craft, and defend! lead a colony of cute slimes in this cozy city-builder clicker. arm your slimes with munitions to stop the overlord's thief goblins from plundering your vaults! casual single-player steam achievements steam trading cards custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud family sharing english french italian german spanish-spain czech japanese korean polish portuguese-brazil portuguese---portugal russian schinese spanish-latin thai turkish ukrainian hungarian tchinese vietnamese positive<br>86% of the 22 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 1805110,
@@ -29810,6 +30085,31 @@
           "currency": "USD",
           "original": 999,
           "final": 899
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4950
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 17800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 3150
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 126000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 990000
         }
       },
       "review_hint": "Very Positive<br>94% of the 738 user reviews for this game are positive.",
@@ -29824,7 +30124,7 @@
       "search_text": "standard procedures standard procedures a casual team vs. team fps about gunfights and negotiation. your character is completely physically simulated and can interact with the world and be injured dynamically. action casual indie multi-player pvp online pvp steam achievements family sharing english very positive<br>94% of the 738 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 4078430,
@@ -32829,6 +33129,31 @@
           "currency": "USD",
           "original": 1999,
           "final": 1799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 11500,
+          "final": 10350
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 37700,
+          "final": 33900
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 7700,
+          "final": 6930
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 260000,
+          "final": 234000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2150000,
+          "final": 1935000
         }
       },
       "review_hint": "Very Positive<br>99% of the 236 user reviews for this game are positive.",
@@ -32843,7 +33168,7 @@
       "search_text": "the serena villa files the serena villa files the only man in a women-only mansion? that's you! starring chinese fmv star wang han and popular influencers winter, kim woohyun, lee yeonwoo, and hyeji, this live-action dating sim blends romance, mystery, and danger. can you catch the stalker and win her heart? adventure rpg simulation single-player steam achievements steam cloud family sharing english korean french italian german spanish-spain indonesian japanese portuguese-brazil russian schinese spanish-latin thai tchinese turkish very positive<br>99% of the 236 user reviews for this game are positive.",
       "first_seen": "2026-12-15T09:45:58+00:00",
       "last_seen": "2026-12-15T09:45:58+00:00",
-      "updated_at": "2026-12-15T09:45:58+00:00"
+      "updated_at": "2026-12-15T11:46:11+00:00"
     },
     {
       "app_id": 1703340,
