@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:43:31+00:00",
+  "updated_at": "2026-12-16T07:14:44+00:00",
   "total_count": 5536,
   "active_count": 349,
   "games": [
@@ -1226,6 +1226,31 @@
           "currency": "USD",
           "original": 619,
           "final": 495
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3500,
+          "final": 2800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 12500,
+          "final": 10000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 1760
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 85000,
+          "final": 68000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 670000,
+          "final": 536000
         }
       },
       "review_hint": "Mixed<br>64% of the 14 user reviews for this game are positive.",
@@ -1240,7 +1265,7 @@
       "search_text": "act normal act normal everyone looks like an npc. some of them are players. blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. just remember one thing: act normal. casual indie multi-player pvp online pvp family sharing english french italian german spanish-spain hungarian japanese korean russian schinese tchinese czech mixed<br>64% of the 14 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 536270,
@@ -4251,6 +4276,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1124
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 9500,
+          "final": 7125
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 26800,
+          "final": 20100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5800,
+          "final": 4350
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 170000,
+          "final": 127500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1410000,
+          "final": 1057000
         }
       },
       "review_hint": "Overwhelmingly Positive<br>97% of the 1,500 user reviews for this game are positive.",
@@ -4265,7 +4315,7 @@
       "search_text": "beatblock beatblock the beat revolves around you in beatblock, the headspinning rhythm-action game! move your paddle and block to the beat in simple yet deviously bombastic levels, each complete with their own unique theming and visuals. action casual indie single-player steam achievements full controller support steam workshop camera comfort custom volume controls adjustable difficulty mouse only option playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud includes level editor family sharing english overwhelmingly positive<br>97% of the 1,500 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 5499680,
@@ -4329,6 +4379,31 @@
           "currency": "USD",
           "original": 799,
           "final": 599
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4125
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 14800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 2625
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 105000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 825000
         }
       },
       "review_hint": "Positive<br>100% of the 16 user reviews for this game are positive.",
@@ -4343,7 +4418,7 @@
       "search_text": "beer thirty beer thirty they're taking your house unless you make $1,000,000 in 14 days. problem: you're on house arrest. shoot holes in the backyard for ingredients, brew beer nobody should drink, and launch it at customers' faces. grab 3 friends, save the house, and post a faster time than every other crew. action indie simulation single-player multi-player co-op online co-op steam achievements camera comfort custom volume controls playable without timed input save anytime stereo sound steam cloud family sharing english french german spanish-spain portuguese-brazil russian schinese japanese spanish-latin positive<br>100% of the 16 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 1812450,
@@ -23046,6 +23121,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1199
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 8200,
+          "final": 6560
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 29800,
+          "final": 23800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5800,
+          "final": 4640
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 242000,
+          "final": 193600
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1600000,
+          "final": 1280000
         }
       },
       "review_hint": "",
@@ -23060,7 +23160,7 @@
       "search_text": "project sena project sena survivors build the underground “ark” as their last refuge, manufacturing weapons and researching the virus while establishing surface outposts. the player becomes the android “sena” and must reclaim the surface from the mutated lifeforms. action indie rpg single-player full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud family sharing english japanese schinese korean tchinese",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 5575420,
@@ -26091,6 +26191,31 @@
           "currency": "USD",
           "original": 3999,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 22800,
+          "final": 11400
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 89000,
+          "final": 44500
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 11600,
+          "final": 5800
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 319000,
+          "final": 159500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3980000,
+          "final": 1990000
         }
       },
       "review_hint": "Very Positive<br>85% of the 1,575 user reviews for this game are positive.",
@@ -26105,7 +26230,7 @@
       "search_text": "river city girls 2 river city girls 2 the river city girls are back! misako, kyoko, kunio, and riki - joined by newcomers marian and provie - hit the streets for an all-new beat-'em-up adventure! team up for local or online co-op and explore a massive world packed with new abilities, enemies, locations, and more! action adventure rpg single-player multi-player co-op online co-op shared/split screen co-op shared/split screen cross-platform multiplayer steam achievements full controller support gamepad recommended dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud remote play together family sharing english french italian german spanish-spain japanese korean schinese spanish-latin tchinese very positive<br>85% of the 1,575 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 1681430,
@@ -26922,6 +27047,31 @@
           "currency": "USD",
           "original": 999,
           "final": 699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 3850
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 13800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 1750
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 98000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 770000
         }
       },
       "review_hint": "Very Positive<br>97% of the 138 user reviews for this game are positive.",
@@ -26936,7 +27086,7 @@
       "search_text": "sandcastle sandcastle on a sun-warmed tropical shore, quietly craft a mighty sandcastle. carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment. casual indie simulation single-player steam achievements custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud family sharing english french german spanish-spain japanese portuguese-brazil russian schinese tchinese korean very positive<br>97% of the 138 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 4980620,
@@ -26987,6 +27137,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1199
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7900,
+          "final": 6320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 27800,
+          "final": 22200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5400,
+          "final": 4320
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 210000,
+          "final": 168000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1700000,
+          "final": 1360000
         }
       },
       "review_hint": "",
@@ -27001,7 +27176,7 @@
       "search_text": "sanitarium enhanced sanitarium enhanced the timeless psychological horror point-and-click adventure sanitarium™ returns with new enhancements. originally released in 1998 and named adventure game of the year, sanitarium enhanced adds full controller support, quality of life improvements, and never-before-seen bonus materials. adventure single-player steam achievements full controller support dualshock controller support dualsense controller support steam cloud family sharing english french german",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 526870,
@@ -28436,6 +28611,31 @@
           "currency": "USD",
           "original": 799,
           "final": 719
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4400,
+          "final": 3960
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 15800,
+          "final": 14200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 115000,
+          "final": 103500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 805000
         }
       },
       "review_hint": "Mixed<br>45% of the 11 user reviews for this game are positive.",
@@ -28450,7 +28650,7 @@
       "search_text": "snowed in snowed in dig through tons of snow, survive the freezing cold, upgrade your tools, and uncover the secrets buried beneath the avalanche. adventure indie simulation single-player camera comfort #category_playable_at_your_own_pace playable without timed input stereo sound family sharing english mixed<br>45% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-16T05:43:31+00:00",
       "last_seen": "2026-12-16T05:43:31+00:00",
-      "updated_at": "2026-12-16T05:43:31+00:00"
+      "updated_at": "2026-12-16T07:14:44+00:00"
     },
     {
       "app_id": 1805110,
