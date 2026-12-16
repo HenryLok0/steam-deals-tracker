@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:52:47+00:00",
+  "updated_at": "2026-12-16T22:26:55+00:00",
   "total_count": 5539,
   "active_count": 349,
   "games": [
@@ -1541,6 +1541,31 @@
           "currency": "USD",
           "original": 2999,
           "final": 2699
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 17200,
+          "final": 15480
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 56100,
+          "final": 50400
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 10900,
+          "final": 9810
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 385000,
+          "final": 346500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3100000,
+          "final": 2790000
         }
       },
       "review_hint": "",
@@ -1555,7 +1580,7 @@
       "search_text": "antopolis: the ant colony simulator antopolis: the ant colony simulator found a colony, dig a nest, and raise an empire of ants in a giant's back garden. a top-down colony sim of pheromone trails, brood and castes, foraging, and three-way war. survive a whole backyard food chain of spiders, birds, frogs, and rival ant colonies. indie simulation strategy early access single-player steam achievements stats family sharing english schinese french italian german spanish-spain arabic czech indonesian japanese korean polish portuguese-brazil russian thai tchinese turkish ukrainian vietnamese",
       "first_seen": "2026-12-16T16:52:47+00:00",
       "last_seen": "2026-12-16T16:52:47+00:00",
-      "updated_at": "2026-12-16T16:52:47+00:00"
+      "updated_at": "2026-12-16T22:26:55+00:00"
     },
     {
       "app_id": 2187220,
@@ -7984,6 +8009,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2700,
+          "final": 2160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10800,
+          "final": 8600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70500,
+          "final": 56400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Mixed<br>69% of the 13 user reviews for this game are positive.",
@@ -7998,7 +8048,7 @@
       "search_text": "deforest a planet deforest a planet a cosy idle game about clearing an entire planet, one tree at a time. hire woodcutters, raise lumbermills and watch your crew spread across a tiny spinning world, until the last tree falls and a bigger planet waits. casual indie simulation strategy single-player steam achievements custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud family sharing english french german spanish-spain japanese korean portuguese-brazil schinese italian arabic indonesian polish russian thai tchinese turkish vietnamese mixed<br>69% of the 13 user reviews for this game are positive.",
       "first_seen": "2026-12-16T16:52:47+00:00",
       "last_seen": "2026-12-16T16:52:47+00:00",
-      "updated_at": "2026-12-16T16:52:47+00:00"
+      "updated_at": "2026-12-16T22:26:55+00:00"
     },
     {
       "app_id": 2524850,
@@ -13641,6 +13691,31 @@
           "currency": "USD",
           "original": 2499,
           "final": 1999
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 13500,
+          "final": 10800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 42800,
+          "final": 34200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 8700,
+          "final": 6960
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 350000,
+          "final": 280000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 2800000,
+          "final": 2240000
         }
       },
       "review_hint": "",
@@ -13655,7 +13730,7 @@
       "search_text": "hardpack rally hardpack rally slide an old two-door through the woods in a 119-stage arcade rally career. build your own stages, race a friend in split screen or hand them a phone to call the next corner. when you’re done chasing times, take the endless road. indie racing sports early access single-player multi-player pvp online pvp shared/split screen pvp shared/split screen adjustable text size custom volume controls playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support stereo sound partial controller support family sharing english",
       "first_seen": "2026-12-16T16:52:47+00:00",
       "last_seen": "2026-12-16T16:52:47+00:00",
-      "updated_at": "2026-12-16T16:52:47+00:00"
+      "updated_at": "2026-12-16T22:26:55+00:00"
     },
     {
       "app_id": 1620730,
