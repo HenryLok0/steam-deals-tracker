@@ -4,7 +4,35 @@
 <title>Steam Deals Tracker</title>
 <link>https://steam-deals.henrylok.me/</link>
 <description>Temporarily free and newly added Steam deals.</description>
-<lastBuildDate>Wed, 16 Dec 2026 23:52:33 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:08:51 +0000</lastBuildDate>
+<item>
+<title>Did You See That?</title>
+<link>https://store.steampowered.com/app/4830110/</link>
+<guid isPermaLink="false">4830110</guid>
+<pubDate>Thu, 17 Dec 2026 05:08:51 +0000</pubDate>
+<description>A 2 Player Anomaly Horror game where not every player sees the same reality. Explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown Bobby loses his temper...</description>
+</item>
+<item>
+<title>Kaiju Princess: Super Survivor Showdown</title>
+<link>https://store.steampowered.com/app/4234750/</link>
+<guid isPermaLink="false">4234750</guid>
+<pubDate>Thu, 17 Dec 2026 05:08:51 +0000</pubDate>
+<description>Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!</description>
+</item>
+<item>
+<title>Sakura no Uta -To Dance Over the Cherry Blossoms-</title>
+<link>https://store.steampowered.com/app/4818880/</link>
+<guid isPermaLink="false">4818880</guid>
+<pubDate>Thu, 17 Dec 2026 05:08:51 +0000</pubDate>
+<description>SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short—and of those who walk on.</description>
+</item>
+<item>
+<title>The Misprint: One in a Million Words</title>
+<link>https://store.steampowered.com/app/5628850/</link>
+<guid isPermaLink="false">5628850</guid>
+<pubDate>Thu, 17 Dec 2026 05:08:51 +0000</pubDate>
+<description>A cozy idle and incremental game about ONE typo. Somewhere in a book of ten million “meow”s, one word is misprinted. Strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong.</description>
+</item>
 <item>
 <title>50 Trillion Grains Of Sand</title>
 <link>https://store.steampowered.com/app/5589520/</link>
@@ -20,13 +48,6 @@
 <description>Start with Fire, Water, Earth and Air, and see what happens when they meet. Fakutori is a cozy automation game where every combination could reveal something new. Discover 100+ elements, build humming production lines and hunt down the mysterious Legendary Blocks!</description>
 </item>
 <item>
-<title>SAND LAND</title>
-<link>https://store.steampowered.com/app/1979440/</link>
-<guid isPermaLink="false">1979440</guid>
-<pubDate>Wed, 16 Dec 2026 23:52:33 +0000</pubDate>
-<description>SAND LAND is an action RPG where you become the main character as Beelzebub, a Fiend Prince. Lead your company of heroic misfits and explore the legendary world of SAND LAND created by Akira Toriyama.</description>
-</item>
-<item>
 <title>Tontics: Gallery Heist</title>
 <link>https://store.steampowered.com/app/5644030/</link>
 <guid isPermaLink="false">5644030</guid>
@@ -39,6 +60,13 @@
 <guid isPermaLink="false">4910350</guid>
 <pubDate>Wed, 16 Dec 2026 16:52:47 +0000</pubDate>
 <description>Found a colony, dig a nest, and raise an empire of ants in a giant's back garden. A top-down colony sim of pheromone trails, brood and castes, foraging, and three-way war. Survive a whole backyard food chain of spiders, birds, frogs, and rival ant colonies.</description>
+</item>
+<item>
+<title>Deforest a Planet</title>
+<link>https://store.steampowered.com/app/5326060/</link>
+<guid isPermaLink="false">5326060</guid>
+<pubDate>Wed, 16 Dec 2026 16:52:47 +0000</pubDate>
+<description>A cosy idle game about clearing an entire planet, one tree at a time. Hire woodcutters, raise lumbermills and watch your crew spread across a tiny spinning world, until the last tree falls and a bigger planet waits.</description>
 </item>
 <item>
 <title>Hardpack Rally</title>
