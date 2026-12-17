@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:08:51+00:00",
+  "updated_at": "2026-12-17T09:06:52+00:00",
   "total_count": 5547,
   "active_count": 349,
   "games": [
@@ -263,6 +263,31 @@
           "currency": "USD",
           "original": 699,
           "final": 594
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3900,
+          "final": 3315
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 9700,
+          "final": 8200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2300,
+          "final": 1955
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 72000,
+          "final": 61200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 595000,
+          "final": 506000
         }
       },
       "review_hint": "Mostly Negative<br>30% of the 46 user reviews for this game are positive.",
@@ -277,7 +302,7 @@
       "search_text": "50 trillion grains of sand 50 trillion grains of sand dig through 50 trillion grains of sand in a first-person incremental digging sim, solo or in 1-4 player online co-op. start with a spoon, buy bigger tools, harness egyptian gods, automate your dig or blast through the sand. discover hidden treasures and uncover a buried pyramid. casual indie simulation single-player multi-player co-op online co-op steam achievements full controller support adjustable text size camera comfort color alternatives custom volume controls #category_playable_at_your_own_pace playable without timed input save anytime stereo sound steam cloud family sharing english french italian german spanish-spain danish dutch japanese korean norwegian polish portuguese-brazil portuguese---portugal schinese spanish-latin swedish mostly negative<br>30% of the 46 user reviews for this game are positive.",
       "first_seen": "2026-12-16T23:52:33+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 251570,
@@ -8622,6 +8647,31 @@
           "currency": "USD",
           "original": 799,
           "final": 679
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4800,
+          "final": 4080
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 17500,
+          "final": 14800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3300,
+          "final": 2805
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 105000,
+          "final": 89200
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 870000,
+          "final": 739000
         }
       },
       "review_hint": "",
@@ -8636,7 +8686,7 @@
       "search_text": "did you see that? did you see that? a 2 player anomaly horror game where not every player sees the same reality. explore a carnival trapped in an endless transformation, detect anomalies, verify with your friend if they see the same thing and make the right decisions before the clown bobby loses his temper... action adventure indie simulation multi-player co-op online co-op steam achievements partial controller support steam cloud hdr available family sharing english french italian german spanish-spain arabic bulgarian czech danish dutch finnish greek hungarian indonesian japanese korean malay norwegian polish portuguese-brazil portuguese---portugal romanian russian schinese spanish-latin swedish thai tchinese turkish ukrainian vietnamese",
       "first_seen": "2026-12-17T05:08:51+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 1984270,
@@ -12239,6 +12289,31 @@
           "currency": "USD",
           "original": 1499,
           "final": 1199
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 7900,
+          "final": 6320
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 27800,
+          "final": 22200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 5400,
+          "final": 4320
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 198000,
+          "final": 158400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1700000,
+          "final": 1360000
         }
       },
       "review_hint": "",
@@ -12253,7 +12328,7 @@
       "search_text": "fakutori fakutori start with fire, water, earth and air, and see what happens when they meet. fakutori is a cozy automation game where every combination could reveal something new. discover 100+ elements, build humming production lines and hunt down the mysterious legendary blocks! indie simulation single-player steam achievements adjustable text size custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input save anytime steam cloud family sharing english french german spanish-spain japanese korean polish portuguese-brazil russian schinese",
       "first_seen": "2026-12-16T23:52:33+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 4461460,
@@ -16925,6 +17000,31 @@
           "currency": "USD",
           "original": 799,
           "final": 719
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 2970
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 16800,
+          "final": 15100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2800,
+          "final": 2520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 110000,
+          "final": 99000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 895000,
+          "final": 805000
         }
       },
       "review_hint": "Positive<br>90% of the 11 user reviews for this game are positive.",
@@ -16939,7 +17039,7 @@
       "search_text": "kaiju princess: super survivor showdown kaiju princess: super survivor showdown explore a phantasmic realm! pulverize your enemies! don't die! ah... but don't forget to find a way out! choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. get ready for a fast-paced roguelike survival game! action casual indie single-player steam achievements steam cloud family sharing tchinese english russian japanese schinese korean positive<br>90% of the 11 user reviews for this game are positive.",
       "first_seen": "2026-12-17T05:08:51+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 1430190,
@@ -26630,6 +26730,31 @@
           "currency": "USD",
           "original": 3499,
           "final": 2799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 18500,
+          "final": 14800
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 58800,
+          "final": 47000
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 11800,
+          "final": 9440
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 495000,
+          "final": 396000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3900000,
+          "final": 3120000
         }
       },
       "review_hint": "Positive<br>97% of the 41 user reviews for this game are positive.",
@@ -26644,7 +26769,7 @@
       "search_text": "sakura no uta -to dance over the cherry blossoms- sakura no uta -to dance over the cherry blossoms- sca-di's award-winning visual novel masterpiece is finally available in english and in full hd! sakura no uta is a story of those whose paths stop short—and of those who walk on. adventure single-player steam achievements steam trading cards steam cloud family sharing english schinese tchinese positive<br>97% of the 41 user reviews for this game are positive.",
       "first_seen": "2026-12-17T05:08:51+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 4551060,
@@ -32134,6 +32259,31 @@
           "currency": "USD",
           "original": 499,
           "final": 399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 2700,
+          "final": 2160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10800,
+          "final": 8600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 1900,
+          "final": 1520
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 70500,
+          "final": 56400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 448000
         }
       },
       "review_hint": "Positive<br>84% of the 13 user reviews for this game are positive.",
@@ -32148,7 +32298,7 @@
       "search_text": "the misprint: one in a million words the misprint: one in a million words a cozy idle and incremental game about one typo. somewhere in a book of ten million “meow”s, one word is misprinted. strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong. casual indie simulation single-player steam achievements custom volume controls mouse only option #category_playable_at_your_own_pace playable without timed input save anytime family sharing english french italian german spanish-spain hungarian japanese korean polish portuguese-brazil russian schinese spanish-latin tchinese ukrainian positive<br>84% of the 13 user reviews for this game are positive.",
       "first_seen": "2026-12-17T05:08:51+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 1304930,
@@ -33541,6 +33691,31 @@
           "currency": "USD",
           "original": 699,
           "final": 524
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3800,
+          "final": 2850
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 14800,
+          "final": 11100
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2500,
+          "final": 1875
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 98500,
+          "final": 73800
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 780000,
+          "final": 585000
         }
       },
       "review_hint": "Mostly Negative<br>26% of the 23 user reviews for this game are positive.",
@@ -33555,7 +33730,7 @@
       "search_text": "tontics: gallery heist tontics: gallery heist tontics: gallery heist is an action-packed online party game for up to 8 players. thieves hide among a hundred gallery visitors, paint forgeries by hand and swap them for the masterpieces. security must spot the fakes in the crowd, but one wrong arrest sends the whole gallery into chaos. action casual indie multi-player pvp online pvp co-op online co-op steam achievements camera comfort custom volume controls adjustable difficulty stereo sound surround sound family sharing english french italian german spanish-spain schinese portuguese-brazil japanese russian turkish hindi maltese mostly negative<br>26% of the 23 user reviews for this game are positive.",
       "first_seen": "2026-12-16T23:52:33+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 585420,
@@ -403200,6 +403375,31 @@
           "currency": "USD",
           "original": 5999,
           "final": 2399
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 47900,
+          "final": 19160
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 179000,
+          "final": 71600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 29800,
+          "final": 11920
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 891000,
+          "final": 356400
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 6980000,
+          "final": 2792000
         }
       },
       "review_hint": "Very Positive<br>86% of the 1,036 user reviews for this game are positive.",
@@ -403214,7 +403414,7 @@
       "search_text": "sand land sand land sand land is an action rpg where you become the main character as beelzebub, a fiend prince. lead your company of heroic misfits and explore the legendary world of sand land created by akira toriyama. action rpg single-player steam achievements full controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud family sharing english french italian german spanish-spain japanese portuguese-brazil schinese tchinese spanish-latin korean polish very positive<br>86% of the 1,036 user reviews for this game are positive.",
       "first_seen": "2026-12-16T23:52:33+00:00",
       "last_seen": "2026-12-17T05:08:51+00:00",
-      "updated_at": "2026-12-17T05:08:51+00:00"
+      "updated_at": "2026-12-17T09:06:52+00:00"
     },
     {
       "app_id": 1431300,
