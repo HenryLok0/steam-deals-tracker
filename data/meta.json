@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18T09:01:49+00:00",
-  "active_count": 352,
+  "updated_at": "2026-12-18T12:15:01+00:00",
+  "active_count": 350,
   "total_count": 5562,
   "free_active": 2,
-  "sale_active": 350,
-  "new_today_count": 13,
+  "sale_active": 348,
+  "new_today_count": 11,
   "new_free_today": 2,
   "backfill_pending": 4577,
   "price_backfill_pending": 0,
-  "expiration_coverage": 0.486,
-  "expiration_backfill_pending": 181
+  "expiration_coverage": 0.48,
+  "expiration_backfill_pending": 182
 }
