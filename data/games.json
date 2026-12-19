@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:29:04+00:00",
+  "updated_at": "2026-12-19T08:49:53+00:00",
   "total_count": 5565,
   "active_count": 352,
   "games": [
@@ -17320,6 +17320,31 @@
           "currency": "USD",
           "original": 499,
           "final": 0
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 3300,
+          "final": 3300
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 10200,
+          "final": 10200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2200,
+          "final": 2200
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 58000,
+          "final": 58000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 560000,
+          "final": 560000
         }
       },
       "review_hint": "Mixed<br>68% of the 97 user reviews for this game are positive.",
@@ -17334,7 +17359,7 @@
       "search_text": "hitman woa - the undying pack hitman woa - the undying pack unlock a series of cosmetics inspired by the undying elusive target mission and gain permanent access to the oroborous - a three-level arcade contract featuring the undying elusive target. action adventure single-player downloadable content steam achievements full controller support tracked controller support dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud family sharing english french italian german spanish-spain japanese russian schinese tchinese mixed<br>68% of the 97 user reviews for this game are positive.",
       "first_seen": "2026-12-18T21:43:17+00:00",
       "last_seen": "2026-12-19T04:29:04+00:00",
-      "updated_at": "2026-12-19T04:29:04+00:00"
+      "updated_at": "2026-12-19T08:49:53+00:00"
     },
     {
       "app_id": 1659040,
@@ -36129,6 +36154,31 @@
           "currency": "USD",
           "original": 199,
           "final": 0
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 1100,
+          "final": 1100
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 2800,
+          "final": 2800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 600,
+          "final": 600
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 20500,
+          "final": 20500
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 170000,
+          "final": 170000
         }
       },
       "review_hint": "",
@@ -36143,7 +36193,7 @@
       "search_text": "vampire party vampire party in vampire party, accidents happen while up to 4 players throw rocks at each other. action casual single-player multi-player pvp online pvp shared/split screen pvp co-op online co-op shared/split screen co-op shared/split screen steam achievements full controller support custom volume controls adjustable difficulty gamepad recommended keyboard only option #category_playable_at_your_own_pace playable without timed input dualshock controller support dualshock controller support dualsense controller support dualsense controller support steam cloud remote play together family sharing english",
       "first_seen": "2026-12-18T21:43:17+00:00",
       "last_seen": "2026-12-19T04:29:04+00:00",
-      "updated_at": "2026-12-19T04:29:04+00:00"
+      "updated_at": "2026-12-19T08:49:53+00:00"
     },
     {
       "app_id": 1794680,
@@ -59983,6 +60033,31 @@
           "currency": "USD",
           "original": 999,
           "final": 849
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4675
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 16800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 2975
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 119000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 935000
         }
       },
       "review_hint": "",
@@ -59997,7 +60072,7 @@
       "search_text": "ant mill inc ant mill inc feed the nest. grow the swarm. devour the world. a dark incremental ant colony game where one ant becomes thousands. gather food, upgrade the nest, uncover strange offerings, and fight for survival. face the hunger - or become it... casual indie simulation strategy single-player steam achievements steam workshop camera comfort color alternatives custom volume controls playable without timed input save anytime stereo sound steam cloud includes level editor family sharing english russian french italian german spanish-spain japanese korean polish portuguese-brazil portuguese---portugal schinese spanish-latin turkish",
       "first_seen": "2026-12-18T21:43:17+00:00",
       "last_seen": "2026-12-19T04:29:04+00:00",
-      "updated_at": "2026-12-19T04:29:04+00:00"
+      "updated_at": "2026-12-19T08:49:53+00:00"
     },
     {
       "app_id": 3832490,
