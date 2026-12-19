@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:43:56+00:00",
+  "updated_at": "2026-12-19T18:58:55+00:00",
   "total_count": 5566,
   "active_count": 352,
   "games": [
@@ -35160,6 +35160,31 @@
           "currency": "USD",
           "original": 4999,
           "final": 4499
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 31800,
+          "final": 28620
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 101800,
+          "final": 91600
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 19800,
+          "final": 17820
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 699000,
+          "final": 629100
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 5500000,
+          "final": 4950000
         }
       },
       "review_hint": "Mostly Positive<br>75% of the 4,052 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -35174,7 +35199,7 @@
       "search_text": "transport fever 3 transport fever 3 transport fever 3, the ultimate transport tycoon returns, bigger, deeper, and more dynamic than ever. build the routes that transform the world across land, sea, and sky using over a century of evolving transport options. design and build your ideal transport network. casual simulation strategy single-player steam achievements full controller support dualshock controller support dualsense controller support includes level editor family sharing english french italian german spanish-spain dutch japanese korean polish portuguese-brazil russian schinese tchinese mostly positive<br>75% of the 4,052 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-19T16:43:56+00:00",
       "last_seen": "2026-12-19T16:43:56+00:00",
-      "updated_at": "2026-12-19T16:43:56+00:00"
+      "updated_at": "2026-12-19T18:58:55+00:00"
     },
     {
       "app_id": 4139890,
