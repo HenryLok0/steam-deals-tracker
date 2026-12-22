@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:12:24+00:00",
+  "updated_at": "2026-12-22T09:45:16+00:00",
   "total_count": 5568,
   "active_count": 351,
   "games": [
@@ -3142,6 +3142,31 @@
           "currency": "USD",
           "original": 699,
           "final": 0
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 4700,
+          "final": 4700
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 12200,
+          "final": 12200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 2700,
+          "final": 2700
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 88000,
+          "final": 88000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 800000,
+          "final": 800000
         }
       },
       "review_hint": "",
@@ -3156,7 +3181,7 @@
       "search_text": "avatar legends: the fighting game - tagah character pack avatar legends: the fighting game - tagah character pack a disciple of avatar sonam, tagah evokes a bygone era with his airbending. using powerful, long-forgotten techniques, tagah is a solid powerhouse who commands the skies and dominates on the ground with an agile and precise bending style. action single-player multi-player pvp online pvp downloadable content full controller support dualshock controller support dualsense controller support steam cloud family sharing english french italian german spanish-spain portuguese-brazil",
       "first_seen": "2026-12-22T00:12:24+00:00",
       "last_seen": "2026-12-22T00:12:24+00:00",
-      "updated_at": "2026-12-22T00:12:24+00:00"
+      "updated_at": "2026-12-22T09:45:16+00:00"
     },
     {
       "app_id": 2840770,
@@ -23518,6 +23543,31 @@
           "currency": "USD",
           "original": 999,
           "final": 849
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 5500,
+          "final": 4675
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 19800,
+          "final": 16800
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 3500,
+          "final": 2975
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 140000,
+          "final": 119000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 1100000,
+          "final": 935000
         }
       },
       "review_hint": "",
@@ -23532,7 +23582,7 @@
       "search_text": "of the devil - episode 3 of the devil - episode 3 political drama is abound when a defense attorney who plays loose with the law is strong-armed into defending one of big brother's most outspoken critics. adventure indie single-player downloadable content family sharing english",
       "first_seen": "2026-12-22T00:12:24+00:00",
       "last_seen": "2026-12-22T00:12:24+00:00",
-      "updated_at": "2026-12-22T00:12:24+00:00"
+      "updated_at": "2026-12-22T09:45:16+00:00"
     },
     {
       "app_id": 5378110,
