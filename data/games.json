@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:08:05+00:00",
+  "updated_at": "2026-12-26T09:18:23+00:00",
   "total_count": 5569,
   "active_count": 352,
   "games": [
@@ -22470,6 +22470,31 @@
           "currency": "USD",
           "original": 3499,
           "final": 2799
+        },
+        "HKD": {
+          "currency": "HKD",
+          "original": 21800,
+          "final": 17440
+        },
+        "zh-Hant": {
+          "currency": "TWD",
+          "original": 56600,
+          "final": 45200
+        },
+        "zh-Hans": {
+          "currency": "CNY",
+          "original": 12800,
+          "final": 10240
+        },
+        "ja": {
+          "currency": "JPY",
+          "original": 390000,
+          "final": 312000
+        },
+        "ko": {
+          "currency": "KRW",
+          "original": 3750000,
+          "final": 3000000
         }
       },
       "review_hint": "Very Positive<br>94% of the 27,217 user reviews for this game are positive.<br><br>The review score for this product is calculated from reviews written in your language based on your preferences.",
@@ -22484,7 +22509,7 @@
       "search_text": "mx bikes mx bikes mx bikes is a realistic motocross simulator, based on a scratch built physics engine that accurately simulates motorcycle dynamics and setup options. racing simulation sports early access single-player multi-player pvp online pvp lan pvp gamepad recommended partial controller support family sharing english very positive<br>94% of the 27,217 user reviews for this game are positive.<br><br>the review score for this product is calculated from reviews written in your language based on your preferences.",
       "first_seen": "2026-12-25T22:36:34+00:00",
       "last_seen": "2026-12-26T05:08:05+00:00",
-      "updated_at": "2026-12-26T05:08:05+00:00"
+      "updated_at": "2026-12-26T09:18:23+00:00"
     },
     {
       "app_id": 4356430,
